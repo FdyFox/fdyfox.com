@@ -191,6 +191,15 @@ code {
 .highlight pre.chroma code {
   padding: 0;
 }
+/* Code-Block zentriert: ```text {center=true} */
+.highlight.is-centered .highlight__title {
+  text-align: center;
+}
+.highlight.is-centered pre.chroma code {
+  display: block;
+  width: fit-content;
+  margin-inline: auto;
+}
 .highlight pre.chroma code.has-scrollbar {
   overflow-x: scroll;
   padding-bottom: 15px;

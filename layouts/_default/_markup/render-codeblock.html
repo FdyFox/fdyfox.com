@@ -1,5 +1,5 @@
 {{ $result := transform.HighlightCodeBlock . -}}
-<div class="highlight{{ if .Attributes.title }} has-title{{ end }}">
+<div class="highlight{{ if .Attributes.title }} has-title{{ end }}{{ if .Attributes.center }} is-centered{{ end }}">
   {{- with .Attributes.title }}
   <span class="highlight__title">{{ . }}</span>
   {{- end }}

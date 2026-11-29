@@ -1,12 +1,12 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-11-29T00:50:29+01:00",
-  "last_login": "2026-11-29T00:47:33+01:00",
+  "updated": "2026-11-29T23:32:23+01:00",
+  "last_login": "2026-11-29T23:31:53+01:00",
   "character": {
     "name": "Ferdy",
     "surname": "Fox",
-    "level": 34,
+    "level": 36,
     "race": "Himmelsgeborener des Hohen Ordens",
     "class": "Magier",
     "spec": "Arkan",
@@ -22,17 +22,17 @@
     "avatar": "wow/ferdy-fox/avatar.jpg"
   },
   "stats": {
-    "health": 893,
-    "power": 2247,
+    "health": 888,
+    "power": 2469,
     "strength": 24,
-    "agility": 34,
-    "intellect": 121,
-    "stamina": 60,
-    "spirit": 82,
-    "armor": 275
+    "agility": 40,
+    "intellect": 133,
+    "stamina": 55,
+    "spirit": 97,
+    "armor": 296
   },
   "power_type": "Mana",
-  "quests_completed": 433,
+  "quests_completed": 461,
   "professions": {
     "primary": [
       {
@@ -42,8 +42,8 @@
       },
       {
         "name": "Kräuterkunde",
-        "skill": 203,
-        "max": 225
+        "skill": 214,
+        "max": 300
       }
     ],
     "secondary": [
@@ -74,10 +74,10 @@
     },
     {
       "slot": "Schultern",
-      "name": "Feen-Mantel",
+      "name": "Palmwedel-Mantel",
       "level": 0,
       "quality": "uncommon",
-      "id": 5820
+      "id": 4140
     },
     {
       "slot": "Hemd",
@@ -123,10 +123,10 @@
     },
     {
       "slot": "Hände",
-      "name": "Isolierte Weisenhandschuhe",
+      "name": "Edelsteinbesetzte Handschuhe",
       "level": 0,
       "quality": "uncommon",
-      "id": 3759
+      "id": 4121
     },
     {
       "slot": "Ring 1",
@@ -137,17 +137,17 @@
     },
     {
       "slot": "Ring 2",
-      "name": "Ring des eisernen Willens",
+      "name": "Gedenkring von Ironforge",
       "level": 0,
       "quality": "uncommon",
-      "id": 1319
+      "id": 4535
     },
     {
       "slot": "Rücken",
-      "name": "Grunzercape der Intelligenz",
+      "name": "Herbeizauberer-Umhang der Eule",
       "level": 0,
       "quality": "uncommon",
-      "id": 15508
+      "id": 9847
     },
     {
       "slot": "Waffenhand",
@@ -169,28 +169,28 @@
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 4946,
+      "value": 5415,
       "max": 12000
     },
     {
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 1260,
+      "value": 1541,
       "max": 12000
     },
     {
       "name": "Ironforge",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 5852,
-      "max": 6000
+      "standing": "Wohlwollend",
+      "tier": 5,
+      "value": 452,
+      "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 4465,
+      "value": 4690,
       "max": 6000
     },
     {
@@ -208,6 +208,13 @@
       "max": 6000
     },
     {
+      "name": "Gelkisklan",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 0,
+      "max": 6000
+    },
+    {
       "name": "Kirin Tor",
       "standing": "Freundlich",
       "tier": 4,
@@ -215,45 +222,52 @@
       "max": 6000
     },
     {
-      "name": "Ratchet",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 775,
-      "max": 3000
-    },
-    {
       "name": "Booty Bay",
       "standing": "Neutral",
       "tier": 3,
-      "value": 675,
+      "value": 1480,
+      "max": 3000
+    },
+    {
+      "name": "Ratchet",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 1177,
       "max": 3000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 650,
+      "value": 1052,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 650,
+      "value": 1052,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 650,
+      "value": 1052,
+      "max": 3000
+    },
+    {
+      "name": "Argentumdämmerung",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 200,
       "max": 3000
     },
     {
       "name": "Blutsegelbukaniere",
       "standing": "Hasserfüllt",
       "tier": 0,
-      "value": 35375,
+      "value": 32000,
       "max": 36000
     }
   ]
