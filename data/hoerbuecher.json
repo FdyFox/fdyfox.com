@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "totals": {
     "books": 127,
     "finished": 70,
     "library_hours": 1322,
-    "listened_hours": 604
+    "listened_hours": 607
   },
   "finished_per_year": [
     [
@@ -23,7 +23,7 @@
   "hours_per_year": [
     [
       "2026",
-      246
+      249
     ],
     [
       "2025",
@@ -142,7 +142,7 @@
       "hours": 24.3,
       "added": "2026-11-26",
       "finished": "",
-      "progress": 13,
+      "progress": 24,
       "cover": "hoerbuecher/covers/94b15031-75e8-43b7-b85b-b516ee70dcd3.jpg"
     },
     {
@@ -162,39 +162,6 @@
   ],
   "heatmap": {
     "weeks": [
-      {
-        "month": "",
-        "days": [
-          {
-            "t": "Mo 24.11.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "Di 25.11.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "Mi 26.11.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "Do 27.11.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "Fr 28.11.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "Sa 29.11.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "So 30.11.2025 · nichts gehört",
-            "l": 0
-          }
-        ]
-      },
       {
         "month": "Dez",
         "days": [
@@ -1470,7 +1437,7 @@
           },
           {
             "t": "Fr 28.08.2026 · 1,6 h",
-            "l": 4
+            "l": 3
           },
           {
             "t": "Sa 29.08.2026 · 1,2 h",
@@ -1788,7 +1755,7 @@
           },
           {
             "t": "Di 03.11.2026 · 1,6 h",
-            "l": 4
+            "l": 3
           },
           {
             "t": "Mi 04.11.2026 · 53 min",
@@ -1906,12 +1873,25 @@
             "l": 2
           },
           {
-            "t": "So 29.11.2026 · 29 min",
-            "l": 2
+            "t": "So 29.11.2026 · 1,6 h",
+            "l": 4
+          }
+        ]
+      },
+      {
+        "month": "Dez",
+        "days": [
+          {
+            "t": "Mo 30.11.2026 · 1,6 h",
+            "l": 4
+          },
+          {
+            "t": "Di 01.12.2026 · nichts gehört",
+            "l": 0
           }
         ]
       }
     ],
-    "active_days": 222
+    "active_days": 223
   }
 }

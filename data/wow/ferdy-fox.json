@@ -1,12 +1,12 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-11-29T23:32:23+01:00",
-  "last_login": "2026-11-29T23:31:53+01:00",
+  "updated": "2026-12-01T00:14:39+01:00",
+  "last_login": "2026-11-30T22:42:08+01:00",
   "character": {
     "name": "Ferdy",
     "surname": "Fox",
-    "level": 36,
+    "level": 38,
     "race": "Himmelsgeborener des Hohen Ordens",
     "class": "Magier",
     "spec": "Arkan",
@@ -22,17 +22,17 @@
     "avatar": "wow/ferdy-fox/avatar.jpg"
   },
   "stats": {
-    "health": 888,
-    "power": 2469,
+    "health": 997,
+    "power": 2856,
     "strength": 24,
     "agility": 40,
-    "intellect": 133,
-    "stamina": 55,
-    "spirit": 97,
-    "armor": 296
+    "intellect": 155,
+    "stamina": 60,
+    "spirit": 106,
+    "armor": 322
   },
   "power_type": "Mana",
-  "quests_completed": 461,
+  "quests_completed": 501,
   "professions": {
     "primary": [
       {
@@ -42,7 +42,7 @@
       },
       {
         "name": "Kräuterkunde",
-        "skill": 214,
+        "skill": 226,
         "max": 300
       }
     ],
@@ -54,12 +54,12 @@
       },
       {
         "name": "Angeln",
-        "skill": 125,
+        "skill": 128,
         "max": 225
       },
       {
         "name": "Erste Hilfe",
-        "skill": 141,
+        "skill": 149,
         "max": 225
       }
     ]
@@ -109,17 +109,17 @@
     },
     {
       "slot": "Füße",
-      "name": "Windgepeitschte Pantoffeln",
+      "name": "Stiefel eines Kodoviehdiebs",
       "level": 0,
       "quality": "uncommon",
-      "id": 263339
+      "id": 15697
     },
     {
       "slot": "Handgelenke",
-      "name": "Waldhainarmschützer",
+      "name": "Seidenbandmanschetten",
       "level": 0,
       "quality": "uncommon",
-      "id": 5315
+      "id": 16791
     },
     {
       "slot": "Hände",
@@ -169,28 +169,28 @@
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 5415,
+      "value": 6208,
       "max": 12000
     },
     {
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 1541,
+      "value": 2185,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 452,
+      "value": 965,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 4690,
+      "value": 5015,
       "max": 6000
     },
     {
@@ -211,7 +211,7 @@
       "name": "Gelkisklan",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 0,
+      "value": 1270,
       "max": 6000
     },
     {
@@ -225,49 +225,56 @@
       "name": "Booty Bay",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1480,
+      "value": 1940,
       "max": 3000
     },
     {
       "name": "Ratchet",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1177,
+      "value": 1520,
       "max": 3000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1052,
+      "value": 1320,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1052,
+      "value": 1320,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1052,
+      "value": 1320,
       "max": 3000
     },
     {
       "name": "Argentumdämmerung",
       "standing": "Neutral",
       "tier": 3,
-      "value": 200,
+      "value": 450,
       "max": 3000
+    },
+    {
+      "name": "Magramklan",
+      "standing": "Hasserfüllt",
+      "tier": 0,
+      "value": 32650,
+      "max": 36000
     },
     {
       "name": "Blutsegelbukaniere",
       "standing": "Hasserfüllt",
       "tier": 0,
-      "value": 32000,
+      "value": 30500,
       "max": 36000
     }
   ]
