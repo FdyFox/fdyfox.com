@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "totals": {
     "books": 127,
     "finished": 70,
@@ -142,7 +142,7 @@
       "hours": 24.3,
       "added": "2026-11-26",
       "finished": "",
-      "progress": 24,
+      "progress": 26,
       "cover": "hoerbuecher/covers/94b15031-75e8-43b7-b85b-b516ee70dcd3.jpg"
     },
     {
@@ -1886,12 +1886,12 @@
             "l": 4
           },
           {
-            "t": "Di 01.12.2026 · nichts gehört",
-            "l": 0
+            "t": "Di 01.12.2026 · 27 min",
+            "l": 2
           }
         ]
       }
     ],
-    "active_days": 223
+    "active_days": 224
   }
 }

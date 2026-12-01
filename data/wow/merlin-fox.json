@@ -1,8 +1,8 @@
 {
   "slug": "merlin-fox",
   "created": "2026-11-18T16:16:03+01:00",
-  "updated": "2026-12-01T00:14:36+01:00",
-  "last_login": "2026-11-21T16:23:57+01:00",
+  "updated": "2026-12-01T23:46:06+01:00",
+  "last_login": "2026-12-01T16:23:31+01:00",
   "character": {
     "name": "Merlin",
     "surname": "Fox",
@@ -14,7 +14,7 @@
     "faction": "Horde",
     "guild": "",
     "ruleset": "Normal",
-    "item_level": 9,
+    "item_level": 0,
     "achievement_points": 0
   },
   "images": {
@@ -22,14 +22,14 @@
     "avatar": "wow/merlin-fox/avatar.jpg"
   },
   "stats": {
-    "health": 291,
-    "power": 480,
-    "strength": 5,
-    "agility": 5,
-    "intellect": 23,
-    "stamina": 14,
-    "spirit": 22,
-    "armor": 33
+    "health": 447,
+    "power": 1035,
+    "strength": 22,
+    "agility": 22,
+    "intellect": 60,
+    "stamina": 35,
+    "spirit": 63,
+    "armor": 169
   },
   "power_type": "Mana",
   "quests_completed": 188,
@@ -68,70 +68,70 @@
     {
       "slot": "Hemd",
       "name": "Lehrlingshemd",
-      "level": 1,
+      "level": 0,
       "quality": "common",
       "id": 6096
     },
     {
       "slot": "Brust",
       "name": "Weiße Leinenrobe",
-      "level": 10,
+      "level": 0,
       "quality": "uncommon",
       "id": 6241
     },
     {
       "slot": "Taille",
       "name": "Graslandschärpe",
-      "level": 20,
+      "level": 0,
       "quality": "uncommon",
       "id": 6477
     },
     {
       "slot": "Beine",
       "name": "Flickenflügelhose",
-      "level": 11,
+      "level": 0,
       "quality": "uncommon",
       "id": 281283
     },
     {
       "slot": "Füße",
       "name": "Ritual-Sandalen des Schattenschutzes",
-      "level": 20,
+      "level": 0,
       "quality": "uncommon",
       "id": 14129
     },
     {
       "slot": "Handgelenke",
       "name": "Mystikerarmreifen",
-      "level": 17,
+      "level": 0,
       "quality": "uncommon",
       "id": 14366
     },
     {
       "slot": "Hände",
       "name": "Wanderer-Handschuhe",
-      "level": 16,
+      "level": 0,
       "quality": "uncommon",
       "id": 5337
     },
     {
       "slot": "Rücken",
       "name": "Kundschafter-Umhang der Intelligenz",
-      "level": 17,
+      "level": 0,
       "quality": "uncommon",
       "id": 15501
     },
     {
       "slot": "Waffenhand",
       "name": "Windreiterstab",
-      "level": 20,
+      "level": 0,
       "quality": "uncommon",
       "id": 5306
     },
     {
       "slot": "Distanzwaffe",
       "name": "Glimmender Zauberstab",
-      "level": 20,
+      "level": 0,
       "quality": "common",
       "id": 5208
     }
@@ -180,13 +180,6 @@
       "max": 3000
     },
     {
-      "name": "Booty Bay",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 1492,
-      "max": 3000
-    },
-    {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
@@ -195,6 +188,13 @@
     },
     {
       "name": "Powderfuse",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 1492,
+      "max": 3000
+    },
+    {
+      "name": "Booty Bay",
       "standing": "Neutral",
       "tier": 3,
       "value": 1492,
