@@ -5,7 +5,11 @@ tags: ["familie", "haus", "garten", "gaming"]
 draft: false
 ---
 
-Ein Donnerstag mit Regalen auf Umwegen, einer Oma ohne Bahn, einem fertigen Weihnachtsstern und endlich einem eigenen Reittier.
+Ein Donnerstag mit einem Türchen zum Weiterverschenken, Regalen auf Umwegen, einer Oma ohne Bahn, einem fertigen Weihnachtsstern und endlich einem eigenen Reittier.
+
+## Türchen Nummer drei: Zum Weiterverschenken
+
+Nach den [sauren Drachenzungen von gestern](/logbuch/2026-12-02/#türchen-nummer-zwei-es-wird-sauer) steckten heute "HITCHIES MYSTERY" in meinem Adventskalender. Die hatte ich mir mal zu Halloween gekauft, so richtig mein Fall sind sie aber nicht. Macht nichts - hier im Haus findet sich bestimmt jemand, der sie gerne isst :)
 
 ## Sonja: Regale mit Umweg über IKEA
 
