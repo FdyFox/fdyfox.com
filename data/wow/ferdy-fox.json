@@ -1,12 +1,12 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-12-05T00:47:49+01:00",
-  "last_login": "2026-12-04T15:31:15+01:00",
+  "updated": "2026-12-05T23:36:48+01:00",
+  "last_login": "2026-12-05T23:36:21+01:00",
   "character": {
     "name": "Ferdy",
     "surname": "Fox",
-    "level": 43,
+    "level": 44,
     "race": "Himmelsgeborener des Hohen Ordens",
     "class": "Magier",
     "spec": "Arkan",
@@ -22,17 +22,17 @@
     "avatar": "wow/ferdy-fox/avatar.jpg"
   },
   "stats": {
-    "health": 2187,
-    "power": 3771,
+    "health": 2223,
+    "power": 3822,
     "strength": 34,
-    "agility": 36,
-    "intellect": 209,
+    "agility": 37,
+    "intellect": 211,
     "stamina": 117,
-    "spirit": 93,
-    "armor": 425
+    "spirit": 95,
+    "armor": 427
   },
   "power_type": "Mana",
-  "quests_completed": 654,
+  "quests_completed": 664,
   "professions": {
     "primary": [
       {
@@ -42,7 +42,7 @@
       },
       {
         "name": "Kräuterkunde",
-        "skill": 249,
+        "skill": 262,
         "max": 300
       }
     ],
@@ -176,28 +176,28 @@
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 8302,
+      "value": 8402,
       "max": 12000
     },
     {
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2966,
+      "value": 2991,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2627,
+      "value": 2652,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 5796,
+      "value": 5821,
       "max": 6000
     },
     {
@@ -222,17 +222,17 @@
       "max": 6000
     },
     {
+      "name": "Booty Bay",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 875,
+      "max": 6000
+    },
+    {
       "name": "Bruderschaft des Pferds",
       "standing": "Freundlich",
       "tier": 4,
       "value": 166,
-      "max": 6000
-    },
-    {
-      "name": "Booty Bay",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 155,
       "max": 6000
     },
     {
@@ -246,28 +246,28 @@
       "name": "Ratchet",
       "standing": "Neutral",
       "tier": 3,
-      "value": 2202,
+      "value": 2562,
       "max": 3000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1952,
+      "value": 2312,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1952,
+      "value": 2312,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1952,
+      "value": 2312,
       "max": 3000
     },
     {
@@ -288,7 +288,7 @@
       "name": "Blutsegelbukaniere",
       "standing": "Hasserfüllt",
       "tier": 0,
-      "value": 25175,
+      "value": 21675,
       "max": 36000
     }
   ]
