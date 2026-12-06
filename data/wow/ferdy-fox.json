@@ -1,8 +1,8 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-12-05T23:36:48+01:00",
-  "last_login": "2026-12-05T23:36:21+01:00",
+  "updated": "2026-12-07T00:16:14+01:00",
+  "last_login": "2026-12-07T00:09:16+01:00",
   "character": {
     "name": "Ferdy",
     "surname": "Fox",
@@ -32,17 +32,17 @@
     "armor": 427
   },
   "power_type": "Mana",
-  "quests_completed": 664,
+  "quests_completed": 681,
   "professions": {
     "primary": [
       {
         "name": "Alchemie",
-        "skill": 78,
-        "max": 150
+        "skill": 153,
+        "max": 225
       },
       {
         "name": "Kräuterkunde",
-        "skill": 262,
+        "skill": 265,
         "max": 300
       }
     ],
@@ -59,7 +59,7 @@
       },
       {
         "name": "Erste Hilfe",
-        "skill": 203,
+        "skill": 225,
         "max": 225
       }
     ]
@@ -176,28 +176,28 @@
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 8402,
+      "value": 8802,
       "max": 12000
     },
     {
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2991,
+      "value": 3085,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2652,
+      "value": 2746,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 5821,
+      "value": 5915,
       "max": 6000
     },
     {
@@ -225,7 +225,7 @@
       "name": "Booty Bay",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 875,
+      "value": 1915,
       "max": 6000
     },
     {
@@ -236,6 +236,13 @@
       "max": 6000
     },
     {
+      "name": "Ratchet",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 82,
+      "max": 6000
+    },
+    {
       "name": "Kirin Tor",
       "standing": "Freundlich",
       "tier": 4,
@@ -243,31 +250,24 @@
       "max": 6000
     },
     {
-      "name": "Ratchet",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 2562,
-      "max": 3000
-    },
-    {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 2312,
+      "value": 2832,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 2312,
+      "value": 2832,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 2312,
+      "value": 2832,
       "max": 3000
     },
     {
@@ -288,7 +288,7 @@
       "name": "Blutsegelbukaniere",
       "standing": "Hasserfüllt",
       "tier": 0,
-      "value": 21675,
+      "value": 16400,
       "max": 36000
     }
   ]
