@@ -1,12 +1,12 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-12-07T00:16:14+01:00",
-  "last_login": "2026-12-07T00:09:16+01:00",
+  "updated": "2026-12-07T23:28:04+01:00",
+  "last_login": "2026-12-07T23:22:39+01:00",
   "character": {
     "name": "Ferdy",
     "surname": "Fox",
-    "level": 44,
+    "level": 46,
     "race": "Himmelsgeborener des Hohen Ordens",
     "class": "Magier",
     "spec": "Arkan",
@@ -22,17 +22,17 @@
     "avatar": "wow/ferdy-fox/avatar.jpg"
   },
   "stats": {
-    "health": 2223,
-    "power": 3822,
-    "strength": 34,
+    "health": 2483,
+    "power": 3939,
+    "strength": 24,
     "agility": 37,
-    "intellect": 211,
-    "stamina": 117,
-    "spirit": 95,
+    "intellect": 216,
+    "stamina": 130,
+    "spirit": 99,
     "armor": 427
   },
   "power_type": "Mana",
-  "quests_completed": 681,
+  "quests_completed": 706,
   "professions": {
     "primary": [
       {
@@ -42,7 +42,7 @@
       },
       {
         "name": "Kräuterkunde",
-        "skill": 265,
+        "skill": 275,
         "max": 300
       }
     ],
@@ -60,7 +60,7 @@
       {
         "name": "Erste Hilfe",
         "skill": 225,
-        "max": 225
+        "max": 300
       }
     ]
   },
@@ -158,10 +158,10 @@
     },
     {
       "slot": "Waffenhand",
-      "name": "Mönchsstab des Gorillas",
+      "name": "Geisterjägerstab des Adlers",
       "level": 0,
       "quality": "uncommon",
-      "id": 866
+      "id": 1613
     },
     {
       "slot": "Distanzwaffe",
@@ -176,29 +176,29 @@
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 8802,
+      "value": 9058,
       "max": 12000
     },
     {
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 3085,
+      "value": 3735,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2746,
+      "value": 2927,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 5915,
-      "max": 6000
+      "standing": "Wohlwollend",
+      "tier": 5,
+      "value": 96,
+      "max": 12000
     },
     {
       "name": "Der Hohe Orden",
@@ -215,6 +215,13 @@
       "max": 6000
     },
     {
+      "name": "Booty Bay",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 2142,
+      "max": 6000
+    },
+    {
       "name": "Druiden der Nachtklaue",
       "standing": "Freundlich",
       "tier": 4,
@@ -222,10 +229,17 @@
       "max": 6000
     },
     {
-      "name": "Booty Bay",
+      "name": "Ratchet",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 1915,
+      "value": 372,
+      "max": 6000
+    },
+    {
+      "name": "Gadgetzan",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 225,
       "max": 6000
     },
     {
@@ -236,10 +250,17 @@
       "max": 6000
     },
     {
-      "name": "Ratchet",
+      "name": "Everlook",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 82,
+      "value": 60,
+      "max": 6000
+    },
+    {
+      "name": "Powderfuse",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 60,
       "max": 6000
     },
     {
@@ -248,27 +269,6 @@
       "tier": 4,
       "value": 0,
       "max": 6000
-    },
-    {
-      "name": "Everlook",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 2832,
-      "max": 3000
-    },
-    {
-      "name": "Gadgetzan",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 2832,
-      "max": 3000
-    },
-    {
-      "name": "Powderfuse",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 2832,
-      "max": 3000
     },
     {
       "name": "Argentumdämmerung",
