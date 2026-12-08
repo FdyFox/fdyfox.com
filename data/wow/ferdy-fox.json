@@ -1,12 +1,12 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-12-07T23:28:04+01:00",
-  "last_login": "2026-12-07T23:22:39+01:00",
+  "updated": "2026-12-08T21:20:36+01:00",
+  "last_login": "2026-12-08T21:20:17+01:00",
   "character": {
     "name": "Ferdy",
     "surname": "Fox",
-    "level": 46,
+    "level": 47,
     "race": "Himmelsgeborener des Hohen Ordens",
     "class": "Magier",
     "spec": "Arkan",
@@ -22,17 +22,17 @@
     "avatar": "wow/ferdy-fox/avatar.jpg"
   },
   "stats": {
-    "health": 2483,
-    "power": 3939,
+    "health": 2527,
+    "power": 3990,
     "strength": 24,
-    "agility": 37,
-    "intellect": 216,
-    "stamina": 130,
-    "spirit": 99,
-    "armor": 427
+    "agility": 38,
+    "intellect": 218,
+    "stamina": 131,
+    "spirit": 101,
+    "armor": 429
   },
   "power_type": "Mana",
-  "quests_completed": 706,
+  "quests_completed": 741,
   "professions": {
     "primary": [
       {
@@ -42,7 +42,7 @@
       },
       {
         "name": "Kräuterkunde",
-        "skill": 275,
+        "skill": 285,
         "max": 300
       }
     ],
@@ -59,7 +59,7 @@
       },
       {
         "name": "Erste Hilfe",
-        "skill": 225,
+        "skill": 240,
         "max": 300
       }
     ]
@@ -176,29 +176,36 @@
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 9058,
+      "value": 9567,
       "max": 12000
     },
     {
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 3735,
+      "value": 5020,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2927,
+      "value": 3586,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 96,
+      "value": 605,
       "max": 12000
+    },
+    {
+      "name": "Booty Bay",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 2795,
+      "max": 6000
     },
     {
       "name": "Der Hohe Orden",
@@ -215,13 +222,6 @@
       "max": 6000
     },
     {
-      "name": "Booty Bay",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 2142,
-      "max": 6000
-    },
-    {
       "name": "Druiden der Nachtklaue",
       "standing": "Freundlich",
       "tier": 4,
@@ -229,17 +229,31 @@
       "max": 6000
     },
     {
-      "name": "Ratchet",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 372,
-      "max": 6000
-    },
-    {
       "name": "Gadgetzan",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 225,
+      "value": 1530,
+      "max": 6000
+    },
+    {
+      "name": "Ratchet",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 1025,
+      "max": 6000
+    },
+    {
+      "name": "Everlook",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 712,
+      "max": 6000
+    },
+    {
+      "name": "Powderfuse",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 712,
       "max": 6000
     },
     {
@@ -247,20 +261,6 @@
       "standing": "Freundlich",
       "tier": 4,
       "value": 166,
-      "max": 6000
-    },
-    {
-      "name": "Everlook",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 60,
-      "max": 6000
-    },
-    {
-      "name": "Powderfuse",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 60,
       "max": 6000
     },
     {
