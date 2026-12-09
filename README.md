@@ -36,6 +36,8 @@ Neue Inhalte starten als Entwurf. Zum Veröffentlichen `draft: false` setzen.
 
 Die Hörbuch-Daten für Wiki und `/now` holt `make hoerbuecher` aus Audiobookshelf (Zugangsdaten in `.env`).
 
+Notizen fürs Logbuch lassen sich unterwegs per Telegram-Bot schreiben: `make telegram` (oder `make sync`) hängt jede Nachricht als Stichpunkt an den Eintrag ihres Tages, Fotos landen im Page Bundle. Fehlende Einträge legt es als Entwurf an; Notizen zu schon committeten Einträgen landen in `.telegram-nachtraege/` (gitignored), damit nichts Rohes online geht. Bot beim @BotFather anlegen, Token als `TELEGRAM_BOT_TOKEN` in `.env`; beim ersten Lauf ohne `TELEGRAM_CHAT_ID` zeigt das Skript die eigene Chat-ID an. Telegram hält Nachrichten nur 24 Stunden vor.
+
 ## Deployment
 
 ### Manuell
@@ -139,5 +141,6 @@ static/
 └── kommentare/               # Kommentar-Backend (PHP)
 scripts/
 ├── abs-sync.py               # Audiobookshelf-Sync (make hoerbuecher)
+├── telegram-sync.py          # Telegram-Notizen ins Logbuch (make telegram)
 └── kommentare-seed.php       # Dummy-Kommentare für die lokale Entwicklung
 ```

@@ -7,3 +7,5 @@ __pycache__/
 .kommentare-dev/
 # Wird beim Build aus den Commit-Messages erzeugt (scripts/changelog-sync.py)
 data/changelog.json
+# Telegram-Notizen zu schon committeten Logbuch-Einträgen (scripts/telegram-sync.py)
+.telegram-nachtraege/

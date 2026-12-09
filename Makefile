@@ -32,7 +32,7 @@ KOMMENTARE_DOCKER := --user $$(id -u):$$(id -g) \
 
 .DEFAULT_GOAL := help
 
-.PHONY: help dev drafts build clean deploy hoerbuecher wow changelog sync open \
+.PHONY: help dev drafts build clean deploy hoerbuecher wow telegram changelog sync open \
         kommentare-start kommentare-stop kommentare-seed
 
 help:
@@ -44,6 +44,7 @@ help:
 	@echo "  make deploy         Bauen und per FTP deployen"
 	@echo "  make hoerbuecher    Hörbuch-Daten aus Audiobookshelf holen"
 	@echo "  make wow            WoW-Forever-Charaktere aus der Blizzard API holen"
+	@echo "  make telegram       Telegram-Notizen als Stichpunkte ins Logbuch holen"
 	@echo "  make changelog      Changelog aus den Commit-Messages sammeln"
 	@echo "  make sync           Alle Datenquellen aktualisieren (scripts/*-sync.py)"
 	@echo "  make open           Lokale Seite im Browser öffnen"
@@ -97,6 +98,9 @@ hoerbuecher:
 
 wow:
 	python3 scripts/wow-sync.py
+
+telegram:
+	python3 scripts/telegram-sync.py
 
 changelog:
 	python3 scripts/changelog-sync.py
