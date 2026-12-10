@@ -4,7 +4,10 @@
 Jede Textnachricht wird ein Stichpunkt im Eintrag ihres Tages (deutsche Zeit, bis
 3 Uhr nachts zählt noch zum Vortag). Fotos landen im Page Bundle und als Bild-
 Stichpunkt, die Bildunterschrift wird zum Alt-Text und zum Dateinamen
-(kinderuni_flyer.jpg), ohne Unterschrift heißt das Bild telegram_HHMMSS.jpg. Fehlt der Eintrag, legt
+(kinderuni_flyer.jpg), ohne Unterschrift heißt das Bild telegram_HHMMSS.jpg. Ein
+"todo:" (Groß-/Kleinschreibung egal) wird mit allem dahinter zum Kommentar
+<!-- TODO: text -->: am Nachrichtenanfang statt eines Stichpunkts, mittendrin
+("Reifen in der Werkstatt. Todo: Ergebnis") hinter dem Stichpunkt. Fehlt der Eintrag, legt
 ./create ihn als Entwurf (draft: true) an. Ist der Eintrag schon committet, landen
 die Notizen stattdessen in .telegram-nachtraege/JJJJ-MM-TT/ (gitignored, nicht
 veröffentlicht), damit keine rohen Stichpunkte unter einem fertigen Beitrag online
@@ -20,6 +23,7 @@ Konfiguration über .env bzw. Umgebungsvariablen:
 
 import json
 import os
+import re
 import subprocess
 import sys
 import urllib.parse
@@ -32,6 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TZ = ZoneInfo("Europe/Berlin")
 DAY_STARTS_AT = 3  # Nachrichten vor 3 Uhr gehören noch zum Vortag
 NACHTRAEGE = ROOT / ".telegram-nachtraege"
+TODO = re.compile(r"\bto-?do\s*:\s*(.*)", re.IGNORECASE | re.DOTALL)  # todo:, ToDo:, TODO: …
 
 
 def load_env():
@@ -118,6 +123,12 @@ def note_for(msg, bundle, when):
         download(file_id, target)
         return bullet(f"![{caption}]({target.name})")
     if msg.get("text"):
+        todo = TODO.search(msg["text"])
+        if todo:
+            # "-->" würde den Kommentar vorzeitig beenden
+            comment = f"<!-- TODO: {todo.group(1).strip().replace('-->', '->')} -->"
+            before = msg["text"][: todo.start()].strip()
+            return bullet(f"{before} {comment}") if before else comment
         return bullet(msg["text"])
     kind = next((k for k in ("voice", "video", "audio", "sticker", "location") if k in msg), "unbekannt")
     return bullet(f"(Telegram-Nachricht vom Typ {kind}, nicht übernommen) {caption}".strip())
