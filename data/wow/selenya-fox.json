@@ -1,0 +1,133 @@
+{
+  "slug": "selenya-fox",
+  "created": "2026-12-11T23:54:04+01:00",
+  "updated": "2026-12-11T23:54:04+01:00",
+  "last_login": "2026-12-11T23:53:11+01:00",
+  "character": {
+    "name": "Selenya",
+    "surname": "Fox",
+    "level": 11,
+    "race": "Nachtelf",
+    "class": "Druide",
+    "spec": "Wilder Kampf",
+    "gender": "Weiblich",
+    "faction": "Allianz",
+    "guild": "",
+    "ruleset": "Normal",
+    "item_level": 0,
+    "achievement_points": 0
+  },
+  "images": {
+    "main": "wow/selenya-fox/main.png",
+    "avatar": "wow/selenya-fox/avatar.jpg"
+  },
+  "stats": {
+    "health": 269,
+    "power": 350,
+    "strength": 23,
+    "agility": 30,
+    "intellect": 31,
+    "stamina": 27,
+    "spirit": 33,
+    "armor": 162
+  },
+  "power_type": "Mana",
+  "quests_completed": 74,
+  "professions": {
+    "primary": [
+      {
+        "name": "Kürschnerei",
+        "skill": 36,
+        "max": 75
+      }
+    ],
+    "secondary": [
+      {
+        "name": "Kochkunst",
+        "skill": 1,
+        "max": 75
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "slot": "Brust",
+      "name": "Schlaf-Roben",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 9598
+    },
+    {
+      "slot": "Taille",
+      "name": "Geschwärzter Ledergürtel",
+      "level": 0,
+      "quality": "common",
+      "id": 6058
+    },
+    {
+      "slot": "Beine",
+      "name": "Abgenutzte Lederhose",
+      "level": 0,
+      "quality": "poor",
+      "id": 1423
+    },
+    {
+      "slot": "Füße",
+      "name": "Fußlappen",
+      "level": 0,
+      "quality": "common",
+      "id": 2571
+    },
+    {
+      "slot": "Hände",
+      "name": "Ausbildungshandschuhe zum Bogenschießen",
+      "level": 0,
+      "quality": "common",
+      "id": 5394
+    },
+    {
+      "slot": "Waffenhand",
+      "name": "Schneidwurzelstab",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 9603
+    }
+  ],
+  "reputations": [
+    {
+      "name": "Darnassus",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 4205,
+      "max": 6000
+    },
+    {
+      "name": "Ironforge",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 125,
+      "max": 6000
+    },
+    {
+      "name": "Stormwind",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 125,
+      "max": 6000
+    },
+    {
+      "name": "Gnomeregangnome",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 125,
+      "max": 6000
+    },
+    {
+      "name": "Zirkel des Cenarius",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 2200,
+      "max": 3000
+    }
+  ]
+}

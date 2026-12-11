@@ -1,12 +1,12 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-12-10T23:26:37+01:00",
-  "last_login": "2026-12-10T23:24:01+01:00",
+  "updated": "2026-12-11T23:54:01+01:00",
+  "last_login": "2026-12-11T21:51:02+01:00",
   "character": {
     "name": "Ferdy",
     "surname": "Fox",
-    "level": 49,
+    "level": 50,
     "race": "Himmelsgeborener des Hohen Ordens",
     "class": "Magier",
     "spec": "Arkan",
@@ -22,17 +22,17 @@
     "avatar": "wow/ferdy-fox/avatar.jpg"
   },
   "stats": {
-    "health": 2088,
-    "power": 4332,
+    "health": 1980,
+    "power": 4323,
     "strength": 25,
-    "agility": 38,
-    "intellect": 238,
-    "stamina": 97,
-    "spirit": 108,
-    "armor": 451
+    "agility": 39,
+    "intellect": 237,
+    "stamina": 87,
+    "spirit": 125,
+    "armor": 458
   },
   "power_type": "Mana",
-  "quests_completed": 787,
+  "quests_completed": 800,
   "professions": {
     "primary": [
       {
@@ -42,7 +42,7 @@
       },
       {
         "name": "Kräuterkunde",
-        "skill": 298,
+        "skill": 300,
         "max": 300
       }
     ],
@@ -67,10 +67,10 @@
   "equipment": [
     {
       "slot": "Kopf",
-      "name": "Dudds Nachdenkhut",
+      "name": "Dämmergewirkter Turban der Eule",
       "level": 0,
       "quality": "uncommon",
-      "id": 277211
+      "id": 10061
     },
     {
       "slot": "Hals",
@@ -179,10 +179,10 @@
     },
     {
       "slot": "Distanzwaffe",
-      "name": "Sternenregner",
+      "name": "Hexerhand des arkanen Zorns",
       "level": 0,
-      "quality": "rare",
-      "id": 13063
+      "quality": "uncommon",
+      "id": 15280
     }
   ],
   "reputations": [
@@ -190,35 +190,42 @@
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 9648,
+      "value": 9833,
       "max": 12000
     },
     {
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 5138,
+      "value": 5308,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 3873,
+      "value": 4088,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 686,
+      "value": 781,
       "max": 12000
     },
     {
       "name": "Booty Bay",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 3817,
+      "value": 3917,
+      "max": 6000
+    },
+    {
+      "name": "Gadgetzan",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 2880,
       "max": 6000
     },
     {
@@ -226,13 +233,6 @@
       "standing": "Freundlich",
       "tier": 4,
       "value": 2785,
-      "max": 6000
-    },
-    {
-      "name": "Gadgetzan",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 2780,
       "max": 6000
     },
     {
@@ -253,21 +253,21 @@
       "name": "Ratchet",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 1782,
+      "value": 1882,
       "max": 6000
     },
     {
       "name": "Everlook",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 1470,
+      "value": 1570,
       "max": 6000
     },
     {
       "name": "Powderfuse",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 1470,
+      "value": 1570,
       "max": 6000
     },
     {
@@ -281,7 +281,7 @@
       "name": "Kirin Tor",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 0,
+      "value": 100,
       "max": 6000
     },
     {
@@ -295,7 +295,7 @@
       "name": "Argentumdämmerung",
       "standing": "Neutral",
       "tier": 3,
-      "value": 450,
+      "value": 615,
       "max": 3000
     },
     {
