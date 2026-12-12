@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "totals": {
     "books": 128,
     "finished": 70,
     "library_hours": 1330,
-    "listened_hours": 621
+    "listened_hours": 623
   },
   "finished_per_year": [
     [
@@ -23,7 +23,7 @@
   "hours_per_year": [
     [
       "2026",
-      263
+      265
     ],
     [
       "2025",
@@ -142,7 +142,7 @@
       "hours": 24.3,
       "added": "2026-11-26",
       "finished": "",
-      "progress": 84,
+      "progress": 90,
       "cover": "hoerbuecher/covers/94b15031-75e8-43b7-b85b-b516ee70dcd3.jpg"
     },
     {
@@ -1404,7 +1404,7 @@
           },
           {
             "t": "Fr 28.08.2026 · 1,6 h",
-            "l": 4
+            "l": 3
           },
           {
             "t": "Sa 29.08.2026 · 1,2 h",
@@ -1898,12 +1898,20 @@
             "l": 4
           },
           {
-            "t": "Fr 11.12.2026 · 33 min",
-            "l": 2
+            "t": "Fr 11.12.2026 · 59 min",
+            "l": 3
+          },
+          {
+            "t": "Sa 12.12.2026 · 1,8 h",
+            "l": 4
+          },
+          {
+            "t": "So 13.12.2026 · nichts gehört",
+            "l": 0
           }
         ]
       }
     ],
-    "active_days": 227
+    "active_days": 228
   }
 }

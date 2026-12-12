@@ -1,12 +1,12 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-11T23:54:04+01:00",
-  "last_login": "2026-12-11T23:53:11+01:00",
+  "updated": "2026-12-13T00:15:15+01:00",
+  "last_login": "2026-12-13T00:14:20+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
-    "level": 11,
+    "level": 15,
     "race": "Nachtelf",
     "class": "Druide",
     "spec": "Wilder Kampf",
@@ -22,22 +22,27 @@
     "avatar": "wow/selenya-fox/avatar.jpg"
   },
   "stats": {
-    "health": 269,
-    "power": 350,
-    "strength": 23,
-    "agility": 30,
-    "intellect": 31,
-    "stamina": 27,
-    "spirit": 33,
-    "armor": 162
+    "health": 352,
+    "power": 544,
+    "strength": 27,
+    "agility": 34,
+    "intellect": 39,
+    "stamina": 30,
+    "spirit": 38,
+    "armor": 330
   },
   "power_type": "Mana",
-  "quests_completed": 74,
+  "quests_completed": 133,
   "professions": {
     "primary": [
       {
+        "name": "Lederverarbeitung",
+        "skill": 35,
+        "max": 75
+      },
+      {
         "name": "Kürschnerei",
-        "skill": 36,
+        "skill": 75,
         "max": 75
       }
     ],
@@ -46,37 +51,49 @@
         "name": "Kochkunst",
         "skill": 1,
         "max": 75
+      },
+      {
+        "name": "Erste Hilfe",
+        "skill": 66,
+        "max": 150
       }
     ]
   },
   "equipment": [
     {
       "slot": "Brust",
-      "name": "Schlaf-Roben",
+      "name": "Stammesweste",
       "level": 0,
       "quality": "uncommon",
-      "id": 9598
+      "id": 3288
     },
     {
       "slot": "Taille",
-      "name": "Geschwärzter Ledergürtel",
+      "name": "Dryweed-Gürtel",
       "level": 0,
-      "quality": "common",
-      "id": 6058
+      "quality": "uncommon",
+      "id": 15399
     },
     {
       "slot": "Beine",
-      "name": "Abgenutzte Lederhose",
+      "name": "Urzeitliche Gamaschen der Magie",
       "level": 0,
-      "quality": "poor",
-      "id": 1423
+      "quality": "uncommon",
+      "id": 15009
     },
     {
       "slot": "Füße",
-      "name": "Fußlappen",
+      "name": "Gepolsterte Stiefel",
       "level": 0,
       "quality": "common",
-      "id": 2571
+      "id": 9601
+    },
+    {
+      "slot": "Handgelenke",
+      "name": "Zeremonielle Lederarmschienen",
+      "level": 0,
+      "quality": "common",
+      "id": 3312
     },
     {
       "slot": "Hände",
@@ -86,47 +103,54 @@
       "id": 5394
     },
     {
-      "slot": "Waffenhand",
-      "name": "Schneidwurzelstab",
+      "slot": "Rücken",
+      "name": "Schwertfederumhang",
       "level": 0,
       "quality": "uncommon",
-      "id": 9603
+      "id": 281289
+    },
+    {
+      "slot": "Schildhand",
+      "name": "Schleierstaub-Medizinbeutel",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 15866
     }
   ],
   "reputations": [
     {
       "name": "Darnassus",
+      "standing": "Wohlwollend",
+      "tier": 5,
+      "value": 1882,
+      "max": 12000
+    },
+    {
+      "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 4205,
+      "value": 807,
       "max": 6000
     },
     {
       "name": "Ironforge",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 125,
+      "value": 620,
       "max": 6000
     },
     {
       "name": "Stormwind",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 125,
-      "max": 6000
-    },
-    {
-      "name": "Gnomeregangnome",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 125,
+      "value": 620,
       "max": 6000
     },
     {
       "name": "Zirkel des Cenarius",
       "standing": "Neutral",
       "tier": 3,
-      "value": 2200,
+      "value": 2535,
       "max": 3000
     }
   ]
