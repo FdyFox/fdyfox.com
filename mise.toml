@@ -1,4 +1,4 @@
 # Tool-Versionen für lokal und GitHub Actions (jdx/mise-action).
 # Updates kommen per Renovate-PR, siehe renovate.json.
 [tools]
-hugo = "0.170.1"
+hugo = "0.172.1"
