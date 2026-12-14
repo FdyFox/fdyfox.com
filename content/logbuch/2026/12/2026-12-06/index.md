@@ -5,7 +5,19 @@ tags: ["familie", "gesundheit", "gaming"]
 draft: false
 ---
 
-Ein Sonntag nach einer kurzen Nacht: zwei Türchen, ein kranker Robin, ein Abschied mit Kuchenresten, eine Oma, die noch ein bisschen länger bleibt, und Fortschritte bei den Berufen in WoW.
+Ein Sonntag nach einer kurzen Nacht: zwei Türchen, ein kranker Robin, ein Abschied mit Kuchenresten, eine Oma, die noch ein bisschen länger bleibt, und Fortschritte bei den Berufen in WoW. Und heute ist der 2. Advent - die zweite Kerze darf brennen.
+
+```text {title="Einen schönen 2. Advent!" center=true}
+        ,       ,
+       (_)     (_)
+        |       |       |       |
+      .===.   .===.   .===.   .===.
+      |   |   |   |   |   |   |   |
+      |   |   |   |   |   |   |   |
+  .-~~|   |~~~|   |~~~|   |~~~|   |~~-.
+ (   * ~~ o ~~ * ~~ o ~~ * ~~ o ~~ *   )
+  `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-'
+```
 
 ## Türchen Nummer sechs: Mütze und Namensschild
 
