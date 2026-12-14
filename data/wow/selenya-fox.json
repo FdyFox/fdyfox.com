@@ -1,18 +1,18 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-13T00:15:15+01:00",
-  "last_login": "2026-12-13T00:14:20+01:00",
+  "updated": "2026-12-14T01:05:50+01:00",
+  "last_login": "2026-12-13T22:54:28+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
-    "level": 15,
+    "level": 17,
     "race": "Nachtelf",
     "class": "Druide",
     "spec": "Wilder Kampf",
     "gender": "Weiblich",
     "faction": "Allianz",
-    "guild": "",
+    "guild": "Orden des Herzens",
     "ruleset": "Normal",
     "item_level": 0,
     "achievement_points": 0
@@ -22,17 +22,17 @@
     "avatar": "wow/selenya-fox/avatar.jpg"
   },
   "stats": {
-    "health": 352,
-    "power": 544,
-    "strength": 27,
-    "agility": 34,
-    "intellect": 39,
-    "stamina": 30,
-    "spirit": 38,
-    "armor": 330
+    "health": 466,
+    "power": 662,
+    "strength": 30,
+    "agility": 36,
+    "intellect": 44,
+    "stamina": 36,
+    "spirit": 40,
+    "armor": 358
   },
   "power_type": "Mana",
-  "quests_completed": 133,
+  "quests_completed": 155,
   "professions": {
     "primary": [
       {
@@ -54,7 +54,7 @@
       },
       {
         "name": "Erste Hilfe",
-        "skill": 66,
+        "skill": 85,
         "max": 150
       }
     ]
@@ -69,17 +69,17 @@
     },
     {
       "slot": "Taille",
-      "name": "Dryweed-Gürtel",
+      "name": "Wassermann-Gürtel",
       "level": 0,
       "quality": "uncommon",
-      "id": 15399
+      "id": 16608
     },
     {
       "slot": "Beine",
-      "name": "Urzeitliche Gamaschen der Magie",
+      "name": "Vagabunden-Gamaschen",
       "level": 0,
       "quality": "uncommon",
-      "id": 15009
+      "id": 5617
     },
     {
       "slot": "Füße",
@@ -97,10 +97,10 @@
     },
     {
       "slot": "Hände",
-      "name": "Ausbildungshandschuhe zum Bogenschießen",
+      "name": "Schäl-Handschuhe",
       "level": 0,
-      "quality": "common",
-      "id": 5394
+      "quality": "uncommon",
+      "id": 15405
     },
     {
       "slot": "Rücken",
@@ -110,11 +110,18 @@
       "id": 281289
     },
     {
-      "slot": "Schildhand",
-      "name": "Schleierstaub-Medizinbeutel",
+      "slot": "Waffenhand",
+      "name": "Eichendrosselstab",
       "level": 0,
       "quality": "uncommon",
-      "id": 15866
+      "id": 15397
+    },
+    {
+      "slot": "Distanzwaffe",
+      "name": "Götze der wandelnden Gezeiten",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 263411
     }
   ],
   "reputations": [
@@ -122,35 +129,35 @@
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 1882,
+      "value": 2620,
       "max": 12000
+    },
+    {
+      "name": "Stormwind",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 1238,
+      "max": 6000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 807,
+      "value": 1163,
       "max": 6000
     },
     {
       "name": "Ironforge",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 620,
-      "max": 6000
-    },
-    {
-      "name": "Stormwind",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 620,
+      "value": 976,
       "max": 6000
     },
     {
       "name": "Zirkel des Cenarius",
       "standing": "Neutral",
       "tier": 3,
-      "value": 2535,
+      "value": 2785,
       "max": 3000
     }
   ]
