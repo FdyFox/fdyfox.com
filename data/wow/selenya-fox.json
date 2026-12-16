@@ -1,12 +1,12 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-15T23:55:46+01:00",
-  "last_login": "2026-12-15T23:54:23+01:00",
+  "updated": "2026-12-17T00:02:55+01:00",
+  "last_login": "2026-12-16T23:58:50+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
-    "level": 26,
+    "level": 28,
     "race": "Nachtelf",
     "class": "Druide",
     "spec": "Wilder Kampf",
@@ -22,27 +22,27 @@
     "avatar": "wow/selenya-fox/avatar.jpg"
   },
   "stats": {
-    "health": 834,
-    "power": 979,
-    "strength": 43,
-    "agility": 56,
-    "intellect": 50,
-    "stamina": 52,
-    "spirit": 54,
-    "armor": 482
+    "health": 984,
+    "power": 1054,
+    "strength": 53,
+    "agility": 61,
+    "intellect": 52,
+    "stamina": 59,
+    "spirit": 57,
+    "armor": 505
   },
   "power_type": "Mana",
-  "quests_completed": 289,
+  "quests_completed": 320,
   "professions": {
     "primary": [
       {
         "name": "Lederverarbeitung",
-        "skill": 108,
+        "skill": 117,
         "max": 150
       },
       {
         "name": "Kürschnerei",
-        "skill": 150,
+        "skill": 179,
         "max": 225
       }
     ],
@@ -59,12 +59,19 @@
       },
       {
         "name": "Erste Hilfe",
-        "skill": 111,
+        "skill": 147,
         "max": 150
       }
     ]
   },
   "equipment": [
+    {
+      "slot": "Hals",
+      "name": "Nachbildung einer Mondsichelhalskette",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 281290
+    },
     {
       "slot": "Hemd",
       "name": "Feines Stoffhemd",
@@ -74,17 +81,17 @@
     },
     {
       "slot": "Brust",
-      "name": "Zeremonieller Lederharnisch",
+      "name": "Knochenbeschlagenes Leder",
       "level": 0,
       "quality": "uncommon",
-      "id": 3313
+      "id": 3431
     },
     {
       "slot": "Taille",
-      "name": "Unerschütterlicher Sattelgurt",
+      "name": "Waldleder-Gürtel",
       "level": 0,
       "quality": "uncommon",
-      "id": 5609
+      "id": 6382
     },
     {
       "slot": "Beine",
@@ -122,6 +129,13 @@
       "id": 11981
     },
     {
+      "slot": "Ring 2",
+      "name": "Präriering des Tigers",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 12007
+    },
+    {
       "slot": "Rücken",
       "name": "Flammenfluchumhang",
       "level": 0,
@@ -148,28 +162,28 @@
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 7476,
+      "value": 7922,
       "max": 12000
     },
     {
       "name": "Stormwind",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 5207,
-      "max": 6000
+      "standing": "Wohlwollend",
+      "tier": 5,
+      "value": 880,
+      "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 4088,
+      "value": 4722,
       "max": 6000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 3338,
+      "value": 3835,
       "max": 6000
     },
     {

@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "totals": {
     "books": 128,
-    "finished": 70,
+    "finished": 71,
     "library_hours": 1330,
-    "listened_hours": 625
+    "listened_hours": 631
   },
   "finished_per_year": [
     [
       "2026",
-      29
+      30
     ],
     [
       "2025",
@@ -23,7 +23,7 @@
   "hours_per_year": [
     [
       "2026",
-      266
+      273
     ],
     [
       "2025",
@@ -130,20 +130,20 @@
   ],
   "in_progress": [
     {
-      "title": "Primal Hunter (Unabridged)",
-      "author": "Zogarth",
-      "series": "Primal Hunter #1",
-      "narrator": "Jim Lacher",
-      "year": "2025",
+      "title": "Server „Erde“ (Buch 3): Eine LitRPG-Abenteuer Serie (German Edition)",
+      "author": "Vasily Mahanenko, Vladimir Koshcheev",
+      "series": "Server \"Erde\" #3",
+      "narrator": "Chris Chord",
+      "year": "2026",
       "language": "German",
       "genres": [
-        "Epic Fantasy, Action & Abenteuer, Militär"
+        "Zeitgenössische Fantasy"
       ],
-      "hours": 24.3,
-      "added": "2026-11-26",
+      "hours": 8.4,
+      "added": "2026-12-03",
       "finished": "",
-      "progress": 98,
-      "cover": "hoerbuecher/covers/94b15031-75e8-43b7-b85b-b516ee70dcd3.jpg"
+      "progress": 73,
+      "cover": "hoerbuecher/covers/3f7c9b59-abcd-47ed-ab44-0a872125bcd6.jpg"
     },
     {
       "title": "Flucht Aus Darom: Eine LitRPG- und GameLit-Serie (Unabridged)",
@@ -1886,12 +1886,20 @@
             "l": 1
           },
           {
-            "t": "Di 15.12.2026 · nichts gehört",
+            "t": "Di 15.12.2026 · 6,2 h",
+            "l": 4
+          },
+          {
+            "t": "Mi 16.12.2026 · 21 min",
+            "l": 1
+          },
+          {
+            "t": "Do 17.12.2026 · nichts gehört",
             "l": 0
           }
         ]
       }
     ],
-    "active_days": 224
+    "active_days": 226
   }
 }
