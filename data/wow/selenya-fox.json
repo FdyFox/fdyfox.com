@@ -1,12 +1,12 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-17T00:02:55+01:00",
-  "last_login": "2026-12-16T23:58:50+01:00",
+  "updated": "2026-12-18T00:34:50+01:00",
+  "last_login": "2026-12-18T00:32:04+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
-    "level": 28,
+    "level": 31,
     "race": "Nachtelf",
     "class": "Druide",
     "spec": "Wilder Kampf",
@@ -22,17 +22,17 @@
     "avatar": "wow/selenya-fox/avatar.jpg"
   },
   "stats": {
-    "health": 984,
-    "power": 1054,
-    "strength": 53,
-    "agility": 61,
-    "intellect": 52,
-    "stamina": 59,
-    "spirit": 57,
-    "armor": 505
+    "health": 1074,
+    "power": 1219,
+    "strength": 55,
+    "agility": 64,
+    "intellect": 58,
+    "stamina": 61,
+    "spirit": 61,
+    "armor": 514
   },
   "power_type": "Mana",
-  "quests_completed": 320,
+  "quests_completed": 400,
   "professions": {
     "primary": [
       {
@@ -42,7 +42,7 @@
       },
       {
         "name": "Kürschnerei",
-        "skill": 179,
+        "skill": 204,
         "max": 225
       }
     ],
@@ -59,8 +59,8 @@
       },
       {
         "name": "Erste Hilfe",
-        "skill": 147,
-        "max": 150
+        "skill": 155,
+        "max": 225
       }
     ]
   },
@@ -137,17 +137,17 @@
     },
     {
       "slot": "Rücken",
-      "name": "Flammenfluchumhang",
+      "name": "Zwergenwachen-Umhang",
       "level": 0,
-      "quality": "rare",
-      "id": 12979
+      "quality": "uncommon",
+      "id": 4504
     },
     {
       "slot": "Waffenhand",
-      "name": "Eichendrosselstab",
+      "name": "Rute des Eiszapfens",
       "level": 0,
       "quality": "uncommon",
-      "id": 15397
+      "id": 2950
     },
     {
       "slot": "Distanzwaffe",
@@ -162,28 +162,28 @@
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 7922,
+      "value": 10360,
       "max": 12000
     },
     {
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 880,
+      "value": 3086,
       "max": 12000
     },
     {
       "name": "Ironforge",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 4722,
-      "max": 6000
+      "standing": "Wohlwollend",
+      "tier": 5,
+      "value": 553,
+      "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 3835,
+      "value": 4860,
       "max": 6000
     },
     {
@@ -197,35 +197,42 @@
       "name": "Ratchet",
       "standing": "Neutral",
       "tier": 3,
-      "value": 600,
+      "value": 625,
       "max": 3000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 550,
+      "value": 575,
       "max": 3000
     },
     {
       "name": "Booty Bay",
       "standing": "Neutral",
       "tier": 3,
-      "value": 550,
+      "value": 575,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 550,
+      "value": 575,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 550,
+      "value": 575,
+      "max": 3000
+    },
+    {
+      "name": "Handelskommission von Azeroth",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 175,
       "max": 3000
     }
   ]

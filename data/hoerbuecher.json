@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "totals": {
     "books": 128,
-    "finished": 71,
+    "finished": 72,
     "library_hours": 1330,
-    "listened_hours": 631
+    "listened_hours": 634
   },
   "finished_per_year": [
     [
       "2026",
-      30
+      31
     ],
     [
       "2025",
@@ -23,7 +23,7 @@
   "hours_per_year": [
     [
       "2026",
-      273
+      276
     ],
     [
       "2025",
@@ -106,15 +106,15 @@
       4
     ],
     [
+      "Server \"Erde\"",
+      3
+    ],
+    [
       "Magic 2.0",
       3
     ],
     [
       "Harry Potter",
-      3
-    ],
-    [
-      "Welt der Verwandelten",
       3
     ]
   ],
@@ -130,20 +130,20 @@
   ],
   "in_progress": [
     {
-      "title": "Server „Erde“ (Buch 3): Eine LitRPG-Abenteuer Serie (German Edition)",
-      "author": "Vasily Mahanenko, Vladimir Koshcheev",
-      "series": "Server \"Erde\" #3",
-      "narrator": "Chris Chord",
-      "year": "2026",
+      "title": "Die Schule der magischen Tiere 1",
+      "author": "Margit Auer",
+      "series": "Die Schule der magischen Tiere (Hörspiele) #1",
+      "narrator": "Wolfgang Riehm, Achim Buch, Verena Herkewitz, Lino Böttcher, Stefan Brönneke, Leonie Wesselow",
+      "year": "2018",
       "language": "German",
       "genres": [
-        "Zeitgenössische Fantasy"
+        "Fantasy & Magie, Kinder-Hörbücher, Tiere, Mit Videospiel-, Film- & Fernsehbezug"
       ],
-      "hours": 8.4,
-      "added": "2026-12-03",
+      "hours": 1.3,
+      "added": "2024-05-16",
       "finished": "",
-      "progress": 73,
-      "cover": "hoerbuecher/covers/3f7c9b59-abcd-47ed-ab44-0a872125bcd6.jpg"
+      "progress": 53,
+      "cover": "hoerbuecher/covers/3935df6d-1d51-4dbb-bef5-363ae1977808.jpg"
     },
     {
       "title": "Flucht Aus Darom: Eine LitRPG- und GameLit-Serie (Unabridged)",
@@ -1894,12 +1894,16 @@
             "l": 1
           },
           {
-            "t": "Do 17.12.2026 · nichts gehört",
+            "t": "Do 17.12.2026 · 2,9 h",
+            "l": 4
+          },
+          {
+            "t": "Fr 18.12.2026 · nichts gehört",
             "l": 0
           }
         ]
       }
     ],
-    "active_days": 226
+    "active_days": 227
   }
 }
