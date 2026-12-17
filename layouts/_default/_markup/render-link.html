@@ -4,6 +4,15 @@
 {{- if and (strings.HasPrefix $dest "/") (not (strings.HasPrefix $dest "//")) -}}
   {{- $dest = strings.TrimPrefix "/" $dest | relURL -}}
 {{- end -}}
+{{- /* Anlagen im Page Bundle (z. B. datei.yaml) veröffentlichen: publishResources ist aus,
+       erst .RelPermalink kopiert die Datei. Bilder bleiben außen vor (Originale mit Exif). */ -}}
+{{- if not $isExternal -}}
+  {{- with .Page.Resources.Get .Destination -}}
+    {{- if ne .ResourceType "image" -}}
+      {{- $dest = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
 <a href="{{ $dest | safeURL }}"
   {{- with .Title }} title="{{ . }}"{{ end }}
   {{- if $isExternal }} target="_blank" rel="noopener noreferrer"{{ end }}>
