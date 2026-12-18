@@ -1,12 +1,12 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-18T00:34:50+01:00",
-  "last_login": "2026-12-18T00:32:04+01:00",
+  "updated": "2026-12-18T22:43:13+01:00",
+  "last_login": "2026-12-18T22:21:13+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
-    "level": 31,
+    "level": 32,
     "race": "Nachtelf",
     "class": "Druide",
     "spec": "Wilder Kampf",
@@ -22,28 +22,28 @@
     "avatar": "wow/selenya-fox/avatar.jpg"
   },
   "stats": {
-    "health": 1074,
-    "power": 1219,
-    "strength": 55,
+    "health": 1111,
+    "power": 1279,
+    "strength": 56,
     "agility": 64,
-    "intellect": 58,
-    "stamina": 61,
-    "spirit": 61,
+    "intellect": 60,
+    "stamina": 62,
+    "spirit": 63,
     "armor": 514
   },
   "power_type": "Mana",
-  "quests_completed": 400,
+  "quests_completed": 412,
   "professions": {
     "primary": [
       {
-        "name": "Lederverarbeitung",
-        "skill": 117,
-        "max": 150
+        "name": "Kürschnerei",
+        "skill": 206,
+        "max": 225
       },
       {
-        "name": "Kürschnerei",
-        "skill": 204,
-        "max": 225
+        "name": "Kräuterkunde",
+        "skill": 51,
+        "max": 75
       }
     ],
     "secondary": [
@@ -162,28 +162,28 @@
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 10360,
+      "value": 10453,
       "max": 12000
     },
     {
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 3086,
+      "value": 3423,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 553,
+      "value": 685,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 4860,
+      "value": 4953,
       "max": 6000
     },
     {
