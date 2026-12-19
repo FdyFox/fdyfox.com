@@ -1,8 +1,8 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-18T22:43:13+01:00",
-  "last_login": "2026-12-18T22:21:13+01:00",
+  "updated": "2026-12-19T23:12:45+01:00",
+  "last_login": "2026-12-19T21:02:41+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
@@ -42,8 +42,8 @@
       },
       {
         "name": "Kräuterkunde",
-        "skill": 51,
-        "max": 75
+        "skill": 126,
+        "max": 150
       }
     ],
     "secondary": [
