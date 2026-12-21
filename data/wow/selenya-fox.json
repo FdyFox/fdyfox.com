@@ -1,8 +1,8 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-19T23:12:45+01:00",
-  "last_login": "2026-12-19T21:02:41+01:00",
+  "updated": "2026-12-21T00:51:57+01:00",
+  "last_login": "2026-12-21T00:47:50+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
@@ -25,25 +25,25 @@
     "health": 1111,
     "power": 1279,
     "strength": 56,
-    "agility": 64,
+    "agility": 67,
     "intellect": 60,
     "stamina": 62,
     "spirit": 63,
-    "armor": 514
+    "armor": 527
   },
   "power_type": "Mana",
-  "quests_completed": 412,
+  "quests_completed": 423,
   "professions": {
     "primary": [
       {
         "name": "Kürschnerei",
-        "skill": 206,
+        "skill": 218,
         "max": 225
       },
       {
         "name": "Kräuterkunde",
-        "skill": 126,
-        "max": 150
+        "skill": 202,
+        "max": 300
       }
     ],
     "secondary": [
@@ -109,10 +109,10 @@
     },
     {
       "slot": "Handgelenke",
-      "name": "Banditen-Armschienen des Affen",
+      "name": "Irrwolfarmschienen",
       "level": 0,
       "quality": "uncommon",
-      "id": 9777
+      "id": 897
     },
     {
       "slot": "Hände",
@@ -162,28 +162,28 @@
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 10453,
+      "value": 10535,
       "max": 12000
     },
     {
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 3423,
+      "value": 3692,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 685,
+      "value": 822,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 4953,
+      "value": 5035,
       "max": 6000
     },
     {

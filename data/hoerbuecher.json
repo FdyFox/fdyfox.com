@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "totals": {
     "books": 129,
     "finished": 72,
     "library_hours": 1354,
-    "listened_hours": 636
+    "listened_hours": 638
   },
   "finished_per_year": [
     [
@@ -23,7 +23,7 @@
   "hours_per_year": [
     [
       "2026",
-      278
+      280
     ],
     [
       "2025",
@@ -142,7 +142,7 @@
       "hours": 24.0,
       "added": "2026-12-18",
       "finished": "",
-      "progress": 7,
+      "progress": 18,
       "cover": "hoerbuecher/covers/21ce4b1c-7a22-43a7-91c2-4b7a08e92ba4.jpg"
     },
     {
@@ -178,39 +178,6 @@
   ],
   "heatmap": {
     "weeks": [
-      {
-        "month": "",
-        "days": [
-          {
-            "t": "Mo 15.12.2025 · 2,1 h",
-            "l": 4
-          },
-          {
-            "t": "Di 16.12.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "Mi 17.12.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "Do 18.12.2025 · nichts gehört",
-            "l": 0
-          },
-          {
-            "t": "Fr 19.12.2025 · 35 min",
-            "l": 2
-          },
-          {
-            "t": "Sa 20.12.2025 · 11 min",
-            "l": 1
-          },
-          {
-            "t": "So 21.12.2025 · 1,1 h",
-            "l": 3
-          }
-        ]
-      },
       {
         "month": "",
         "days": [
@@ -1916,10 +1883,27 @@
           {
             "t": "Fr 18.12.2026 · 1,6 h",
             "l": 3
+          },
+          {
+            "t": "Sa 19.12.2026 · nichts gehört",
+            "l": 0
+          },
+          {
+            "t": "So 20.12.2026 · 2,4 h",
+            "l": 4
+          }
+        ]
+      },
+      {
+        "month": "",
+        "days": [
+          {
+            "t": "Mo 21.12.2026 · nichts gehört",
+            "l": 0
           }
         ]
       }
     ],
-    "active_days": 228
+    "active_days": 225
   }
 }
