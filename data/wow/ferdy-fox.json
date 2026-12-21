@@ -1,8 +1,8 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-12-21T00:51:54+01:00",
-  "last_login": "2026-12-14T11:58:24+01:00",
+  "updated": "2026-12-21T23:12:58+01:00",
+  "last_login": "2026-12-21T13:44:42+01:00",
   "character": {
     "name": "Ferdy",
     "surname": "Fox",
@@ -22,14 +22,14 @@
     "avatar": "wow/ferdy-fox/avatar.jpg"
   },
   "stats": {
-    "health": 1980,
-    "power": 4323,
-    "strength": 25,
-    "agility": 39,
-    "intellect": 237,
-    "stamina": 87,
-    "spirit": 125,
-    "armor": 458
+    "health": 1545,
+    "power": 2808,
+    "strength": 6,
+    "agility": 12,
+    "intellect": 136,
+    "stamina": 58,
+    "spirit": 53,
+    "armor": 101
   },
   "power_type": "Mana",
   "quests_completed": 800,

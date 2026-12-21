@@ -1,12 +1,12 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-21T00:51:57+01:00",
-  "last_login": "2026-12-21T00:47:50+01:00",
+  "updated": "2026-12-21T23:13:01+01:00",
+  "last_login": "2026-12-21T23:07:16+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
-    "level": 32,
+    "level": 36,
     "race": "Nachtelf",
     "class": "Druide",
     "spec": "Wilder Kampf",
@@ -22,27 +22,27 @@
     "avatar": "wow/selenya-fox/avatar.jpg"
   },
   "stats": {
-    "health": 1111,
-    "power": 1279,
-    "strength": 56,
-    "agility": 67,
-    "intellect": 60,
-    "stamina": 62,
-    "spirit": 63,
-    "armor": 527
+    "health": 1504,
+    "power": 1384,
+    "strength": 84,
+    "agility": 92,
+    "intellect": 61,
+    "stamina": 81,
+    "spirit": 66,
+    "armor": 753
   },
   "power_type": "Mana",
-  "quests_completed": 423,
+  "quests_completed": 495,
   "professions": {
     "primary": [
       {
         "name": "Kürschnerei",
-        "skill": 218,
+        "skill": 225,
         "max": 225
       },
       {
         "name": "Kräuterkunde",
-        "skill": 202,
+        "skill": 211,
         "max": 300
       }
     ],
@@ -66,11 +66,25 @@
   },
   "equipment": [
     {
-      "slot": "Hals",
-      "name": "Nachbildung einer Mondsichelhalskette",
+      "slot": "Kopf",
+      "name": "Schildwachenkappe des Ritters",
       "level": 0,
       "quality": "uncommon",
-      "id": 281290
+      "id": 7441
+    },
+    {
+      "slot": "Hals",
+      "name": "Waldanhänger des Tigers",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 12040
+    },
+    {
+      "slot": "Schultern",
+      "name": "Schildwachenschultern des Tigers",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 7445
     },
     {
       "slot": "Hemd",
@@ -88,10 +102,10 @@
     },
     {
       "slot": "Taille",
-      "name": "Waldleder-Gürtel",
+      "name": "Windgetragener Gürtel",
       "level": 0,
       "quality": "uncommon",
-      "id": 6382
+      "id": 6719
     },
     {
       "slot": "Beine",
@@ -137,17 +151,17 @@
     },
     {
       "slot": "Rücken",
-      "name": "Zwergenwachen-Umhang",
+      "name": "Tigerfellmantel",
       "level": 0,
-      "quality": "uncommon",
-      "id": 4504
+      "quality": "rare",
+      "id": 13108
     },
     {
       "slot": "Waffenhand",
-      "name": "Rute des Eiszapfens",
+      "name": "Mavoris' Kriegsstab",
       "level": 0,
       "quality": "uncommon",
-      "id": 2950
+      "id": 270049
     },
     {
       "slot": "Distanzwaffe",
@@ -162,28 +176,28 @@
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 10535,
+      "value": 11428,
       "max": 12000
     },
     {
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 3692,
+      "value": 4555,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 822,
+      "value": 1441,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 5035,
+      "value": 5485,
       "max": 6000
     },
     {
@@ -194,38 +208,38 @@
       "max": 3000
     },
     {
+      "name": "Booty Bay",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 1037,
+      "max": 3000
+    },
+    {
       "name": "Ratchet",
       "standing": "Neutral",
       "tier": 3,
-      "value": 625,
+      "value": 950,
       "max": 3000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 575,
-      "max": 3000
-    },
-    {
-      "name": "Booty Bay",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 575,
+      "value": 837,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 575,
+      "value": 837,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 575,
+      "value": 837,
       "max": 3000
     },
     {
@@ -234,6 +248,13 @@
       "tier": 3,
       "value": 175,
       "max": 3000
+    },
+    {
+      "name": "Blutsegelbukaniere",
+      "standing": "Hasserfüllt",
+      "tier": 0,
+      "value": 33500,
+      "max": 36000
     }
   ]
 }
