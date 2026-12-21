@@ -1,0 +1,8 @@
+# Daten der Wiki-Seite /wiki/musik/ge-wham-t/ (Layout wiki/ge-wham-t.html), ein Eintrag pro Jahr:
+#   datum: erster Treffer des Jahres; fehlt er, gilt das Jahr als "noch nicht ge-wham-t"
+#   wo:    Ort oder Umstand (optional, Markdown erlaubt)
+#   url:   Beitrag dazu, z. B. /logbuch/2026-12-21/ (optional)
+# Das neueste Jahr steht oben auf der Kassette.
+
+# 2026: Stand 21.12. noch nicht ge-wham-t
+- jahr: 2026

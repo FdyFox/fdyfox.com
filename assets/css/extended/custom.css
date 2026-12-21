@@ -1951,3 +1951,77 @@ code {
   -webkit-background-clip: text;
   background-clip: text;
 }
+
+/* Wiki: Ge-wham-t (Kassette, Jahresleiste) */
+.whamt-hero {
+  display: grid;
+  grid-template-columns: 13rem 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.whamt-tape { display: block; width: 100%; height: auto; }
+.tape-body   { fill: var(--theme); stroke: var(--border); stroke-width: 2; }
+.tape-label  { fill: color-mix(in srgb, var(--accent2) 22%, var(--entry)); }
+.tape-text   { fill: var(--primary); font: 700 13px "JetBrains Mono", "Fira Code", monospace; }
+.tape-window { fill: var(--theme); }
+.tape-reel circle { fill: var(--entry); stroke: var(--secondary); stroke-width: 2; }
+.tape-reel path   { fill: none; stroke: var(--secondary); stroke-width: 2.5; }
+.tape-foot   { fill: none; stroke: var(--border); stroke-width: 2; }
+.tape-hole   { fill: var(--border); }
+.is-whamt .tape-label { fill: color-mix(in srgb, #f38ba8 45%, var(--entry)); }
+@media (prefers-reduced-motion: no-preference) {
+  .is-whamt .tape-reel { animation: whamt-spin 5s linear infinite; }
+}
+@keyframes whamt-spin { to { transform: rotate(360deg); } }
+.whamt-status { display: flex; flex-direction: column; align-items: flex-start; gap: 0.2rem; }
+.whamt-big { font-size: 1.6rem; line-height: 1.25; color: var(--primary); }
+.whamt-wo { color: var(--secondary); }
+
+.whamt-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 50%;
+  background: #f38ba8;
+  color: #1e1e2e;
+  font: 700 0.85rem/1 "JetBrains Mono", "Fira Code", monospace;
+}
+.whamt-row {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  gap: 0.2rem 0.8rem;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  font-size: 0.8rem;
+  color: var(--secondary);
+}
+.whamt-info { grid-column: 2; }
+.whamt-axis { margin-bottom: 0.2rem; }
+.whamt-axis > div { display: grid; grid-template-columns: 25fr 25.27fr 24.46fr 25.27fr; }
+.whamt-track {
+  position: relative;
+  height: 1.7rem;
+  border-radius: 6px;
+  /* Jan-Sep abgedunkelt, danach Linien an den Monatsanfängen von Oktober bis Dezember */
+  background:
+    linear-gradient(color-mix(in srgb, var(--secondary) 45%, transparent), color-mix(in srgb, var(--secondary) 45%, transparent)) 25% 0 / 1px 100% no-repeat,
+    linear-gradient(color-mix(in srgb, var(--secondary) 45%, transparent), color-mix(in srgb, var(--secondary) 45%, transparent)) 50.27% 0 / 1px 100% no-repeat,
+    linear-gradient(color-mix(in srgb, var(--secondary) 45%, transparent), color-mix(in srgb, var(--secondary) 45%, transparent)) 74.73% 0 / 1px 100% no-repeat,
+    linear-gradient(90deg, color-mix(in srgb, var(--entry) 45%, transparent) 25%, var(--entry) 0);
+}
+.whamt-xmas { position: absolute; inset: 0 auto 0 93.48%; border-left: 1px dashed var(--secondary); }
+.whamt-track .whamt-dot {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 2px var(--theme);
+}
+.post-content .whamt-hint { font-size: 0.8rem; color: var(--secondary); }
+@media (max-width: 600px) {
+  .whamt-hero { grid-template-columns: 1fr; }
+  .whamt-tape { max-width: 13rem; }
+}

@@ -1,0 +1,92 @@
+{{- define "main" }}
+{{- /* Wiki "Ge-wham-t": erster "Last Christmas"-Treffer pro Jahr aus data/gewhamt.yaml */}}
+{{- $jahre := sort hugo.Data.gewhamt "jahr" "desc" }}
+{{- $aktuell := index $jahre 0 }}
+{{- $lastmod := .Lastmod }}
+{{- with os.Stat "data/gewhamt.yaml" }}{{ if .ModTime.After $lastmod }}{{ $lastmod = .ModTime }}{{ end }}{{ end }}
+<article class="post-single wiki-page whamt">
+  <header class="post-header">
+    {{ partial "wiki_breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{- if .Description }}
+    <div class="post-description">{{ .Description }}</div>
+    {{- end }}
+  </header>
+
+  <div class="post-content md-content">
+    {{- /* Kassette: Die Spulen drehen sich, sobald das Lied gelaufen ist */}}
+    <section class="wiki-box whamt-hero{{ if $aktuell.datum }} is-whamt{{ end }}">
+      <svg class="whamt-tape" viewBox="0 0 200 126" aria-hidden="true">
+        <rect class="tape-body" x="2" y="2" width="196" height="122" rx="10"/>
+        <rect class="tape-label" x="16" y="14" width="168" height="76" rx="6"/>
+        <text class="tape-text" x="100" y="32" text-anchor="middle">Last Christmas</text>
+        <rect class="tape-window" x="42" y="42" width="116" height="36" rx="18"/>
+        {{- range slice 62 138 }}
+        <g transform="translate({{ . }} 60)">
+          <g class="tape-reel">
+            <circle r="12"/>
+            <path d="M0-11V-6M9.5-5.5 5.2-3M9.5 5.5 5.2 3M0 11V6M-9.5 5.5-5.2 3M-9.5-5.5-5.2-3"/>
+          </g>
+        </g>
+        {{- end }}
+        <path class="tape-foot" d="M44 124 52 100H148L156 124"/>
+        <circle class="tape-hole" cx="70" cy="113" r="4"/><circle class="tape-hole" cx="130" cy="113" r="4"/>
+      </svg>
+      <div class="whamt-status">
+        <span class="wiki-box-title">{{ $aktuell.jahr }}</span>
+        {{- with $aktuell.datum }}
+        {{- $d := time.AsTime . }}
+        <strong class="whamt-big">Ge-wham-t!</strong>
+        <span>am <time datetime="{{ $d.Format "2006-01-02" }}">{{ $d | time.Format "2. January" }}</time>, Tag {{ $d.YearDay }} des Jahres</span>
+        {{- with $aktuell.wo }}<span class="whamt-wo">{{ . | $.RenderString }}</span>{{ end }}
+        {{- with $aktuell.url }}<a href="{{ . }}">Zum Beitrag →</a>{{ end }}
+        {{- else }}
+        <strong class="whamt-big">Noch nicht ge-wham-t</strong>
+        <span>Die Kassette steht noch still.</span>
+        {{- end }}
+      </div>
+    </section>
+
+    {{ .Content }}
+
+    <h2 id="jahr-fuer-jahr">Jahr für Jahr</h2>
+    {{- /* Jan-Sep teilen sich das erste Viertel der Leiste, Okt-Dez den Rest:
+           Vor Oktober ist kaum mit einem Treffer zu rechnen */}}
+    <div class="whamt-chart">
+      <div class="whamt-row whamt-axis" aria-hidden="true">
+        <span></span>
+        <div><span>Jan–Sep</span><span>Okt</span><span>Nov</span><span>Dez</span></div>
+      </div>
+      {{- range $jahre }}
+      <div class="whamt-row">
+        <span class="whamt-year">{{ .jahr }}</span>
+        <div class="whamt-track">
+          <span class="whamt-xmas"></span>
+          {{- with .datum }}
+          {{- $d := time.AsTime . }}
+          {{- $okt := (time.AsTime (printf "%d-10-01" $d.Year)).YearDay }}
+          {{- $pos := 0.0 }}
+          {{- if lt $d.YearDay $okt }}
+            {{- $pos = mul 25.0 (div (float (sub $d.YearDay 1)) (sub $okt 1)) }}
+          {{- else }}
+            {{- $pos = add 25.0 (mul 75.0 (div (float (sub $d.YearDay $okt)) 92)) }}
+          {{- end }}
+          <span class="whamt-dot" style="left:{{ printf "%.2f" $pos | safeCSS }}%" aria-hidden="true">♪</span>
+          {{- end }}
+        </div>
+        <span class="whamt-info">
+          {{- with .datum }}{{ $d := time.AsTime . }}<time datetime="{{ $d.Format "2006-01-02" }}">{{ $d | time.Format "02.01.2006" }}</time>{{ else }}noch offen{{ end }}
+          {{- with .wo }} · {{ . | $.RenderString }}{{ end }}
+          {{- with .url }} · <a href="{{ . }}">Beitrag</a>{{ end -}}
+        </span>
+      </div>
+      {{- end }}
+    </div>
+    <p class="whamt-hint">Januar bis September sind gestaucht, die gestrichelte Linie ist Heiligabend.</p>
+  </div>
+
+  <footer class="post-footer">
+    <p class="wiki-lastmod">Diese Seite wurde zuletzt am {{ $lastmod | time.Format "02.01.2006" }} bearbeitet.</p>
+  </footer>
+</article>
+{{- end }}
