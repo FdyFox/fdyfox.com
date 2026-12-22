@@ -1,12 +1,12 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-21T23:13:01+01:00",
-  "last_login": "2026-12-21T23:07:16+01:00",
+  "updated": "2026-12-22T23:05:39+01:00",
+  "last_login": "2026-12-22T19:39:23+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
-    "level": 36,
+    "level": 37,
     "race": "Nachtelf",
     "class": "Druide",
     "spec": "Wilder Kampf",
@@ -22,27 +22,27 @@
     "avatar": "wow/selenya-fox/avatar.jpg"
   },
   "stats": {
-    "health": 1504,
-    "power": 1384,
-    "strength": 84,
-    "agility": 92,
-    "intellect": 61,
+    "health": 1531,
+    "power": 1429,
+    "strength": 96,
+    "agility": 89,
+    "intellect": 62,
     "stamina": 81,
-    "spirit": 66,
+    "spirit": 68,
     "armor": 753
   },
   "power_type": "Mana",
-  "quests_completed": 495,
+  "quests_completed": 513,
   "professions": {
     "primary": [
       {
         "name": "Kürschnerei",
         "skill": 225,
-        "max": 225
+        "max": 300
       },
       {
         "name": "Kräuterkunde",
-        "skill": 211,
+        "skill": 213,
         "max": 300
       }
     ],
@@ -59,7 +59,7 @@
       },
       {
         "name": "Erste Hilfe",
-        "skill": 155,
+        "skill": 218,
         "max": 225
       }
     ]
@@ -102,17 +102,17 @@
     },
     {
       "slot": "Taille",
-      "name": "Windgetragener Gürtel",
+      "name": "Greifer-Gürtel",
       "level": 0,
       "quality": "uncommon",
-      "id": 6719
+      "id": 9687
     },
     {
       "slot": "Beine",
-      "name": "Hose des Schmieds",
+      "name": "Pelzhose",
       "level": 0,
       "quality": "uncommon",
-      "id": 1310
+      "id": 281295
     },
     {
       "slot": "Füße",
@@ -176,28 +176,35 @@
       "name": "Darnassus",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 11428,
+      "value": 11928,
       "max": 12000
     },
     {
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 4555,
+      "value": 4980,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 1441,
+      "value": 1941,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 5485,
+      "value": 5722,
+      "max": 6000
+    },
+    {
+      "name": "Gelkisklan",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 0,
       "max": 6000
     },
     {
@@ -211,35 +218,42 @@
       "name": "Booty Bay",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1037,
+      "value": 1112,
       "max": 3000
     },
     {
       "name": "Ratchet",
       "standing": "Neutral",
       "tier": 3,
-      "value": 950,
+      "value": 1100,
       "max": 3000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 837,
+      "value": 912,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 837,
+      "value": 912,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 837,
+      "value": 912,
+      "max": 3000
+    },
+    {
+      "name": "Argentumdämmerung",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 300,
       "max": 3000
     },
     {
