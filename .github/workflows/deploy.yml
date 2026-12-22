@@ -22,6 +22,15 @@ jobs:
       - name: Collect changelog
         run: python3 scripts/changelog-sync.py
 
+      # Umgerechnete Bilder aus früheren Läufen wiederverwenden. Ändern sich Bilder oder
+      # Layouts, dient der letzte Stand als Grundlage und wird danach neu gespeichert.
+      - name: Cache processed images
+        uses: actions/cache@v6
+        with:
+          path: resources/_gen
+          key: hugo-images-${{ hashFiles('content/**/*.jpg', 'content/**/*.jpeg', 'content/**/*.png', 'content/**/*.webp', 'assets/**', 'layouts/**', 'mise.toml') }}
+          restore-keys: hugo-images-
+
       - name: Build
         run: hugo --minify
 
