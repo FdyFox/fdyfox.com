@@ -5,7 +5,7 @@ tags: ["familie", "gesundheit", "gaming"]
 draft: false
 ---
 
-Heute gab es wieder Adventskalender, ein fertig gebautes Klemmbausteinset, ein bisschen WoW und leider einen Tag voller Kopfschmerzen.
+Heute gab es wieder Adventskalender, ein fertig gebautes Klemmbausteinset, ein bisschen WoW, leider einen Tag voller Kopfschmerzen - und am Ende bin ich auch noch ge-wham-t worden.
 
 ## Türchen Nummer zweiundzwanzig: Blau und ein Tempel
 
@@ -34,3 +34,9 @@ Ganz ohne WoW ging der Tag dann doch nicht. Meine Druidin [Selenya Fox](/wiki/sp
 Bei der Kürschnerei ist das Maximum, das gestern noch bei 225 lag, auf 300 gestiegen - jetzt kann es dort also weitergehen. Kräuterkunde ist leicht auf 213 geklettert, und Erste Hilfe hat einen ordentlichen Sprung von 155 auf 218 gemacht.
 
 Neue Ausrüstung gab es auch: einen Greifer-Gürtel und eine Pelzhose.
+
+## Ge-wham-t: Sonja macht kurzen Prozess
+
+Gestern ist ja die neue Wiki-Seite [Ge-wham-t](/wiki/musik/ge-wham-t/) online gegangen, auf der ich festhalte, wann mir jedes Jahr zum ersten Mal "Last Christmas" über den Weg läuft. Bis heute stand die Kassette dort für 2026 noch still.
+
+Das hat genau so lange gehalten, bis ich Sonja davon erzählt habe. Sie musste mir natürlich direkt eine Sprachnachricht mit dem Lied schicken. Damit ist das Thema für dieses Jahr durch :)
