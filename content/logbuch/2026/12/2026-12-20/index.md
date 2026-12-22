@@ -5,7 +5,19 @@ tags: ["familie", "gaming", "meta"]
 draft: false
 ---
 
-Letzter Tag meines [Wochenendes in Emmendingen](/logbuch/2026-12-18/): Hunde abholen, ein vorgezogenes Weihnachtsfest bei Oma Ulli, eine lange Heimfahrt, ein bisschen WoW und zum Abschluss besserer Spamschutz für die Kommentare. Ein Türchen gibt es auch heute nicht - dafür darf ich morgen erst mal die Adventskalender nachholen :)
+Letzter Tag meines [Wochenendes in Emmendingen](/logbuch/2026-12-18/): Hunde abholen, ein vorgezogenes Weihnachtsfest bei Oma Ulli, eine lange Heimfahrt, ein bisschen WoW und zum Abschluss besserer Spamschutz für die Kommentare. Ein Türchen gibt es auch heute nicht - dafür darf ich morgen erst mal die Adventskalender nachholen :) Und heute ist der 4. Advent - jetzt dürfen alle vier Kerzen brennen.
+
+```text {title="Einen schönen 4. Advent!" center=true}
+        ,       ,       ,       ,
+       (_)     (_)     (_)     (_)
+        |       |       |       |
+      .===.   .===.   .===.   .===.
+      |   |   |   |   |   |   |   |
+      |   |   |   |   |   |   |   |
+  .-~~|   |~~~|   |~~~|   |~~~|   |~~-.
+ (   * ~~ o ~~ * ~~ o ~~ * ~~ o ~~ *   )
+  `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-'
+```
 
 ## Die Hunde sind zurück
 
