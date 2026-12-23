@@ -1,12 +1,12 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-22T23:05:39+01:00",
-  "last_login": "2026-12-22T19:39:23+01:00",
+  "updated": "2026-12-23T22:48:20+01:00",
+  "last_login": "2026-12-23T12:44:00+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
-    "level": 37,
+    "level": 38,
     "race": "Nachtelf",
     "class": "Druide",
     "spec": "Wilder Kampf",
@@ -22,27 +22,27 @@
     "avatar": "wow/selenya-fox/avatar.jpg"
   },
   "stats": {
-    "health": 1531,
-    "power": 1429,
-    "strength": 96,
-    "agility": 89,
-    "intellect": 62,
-    "stamina": 81,
-    "spirit": 68,
-    "armor": 753
+    "health": 1544,
+    "power": 1489,
+    "strength": 102,
+    "agility": 94,
+    "intellect": 64,
+    "stamina": 80,
+    "spirit": 69,
+    "armor": 766
   },
   "power_type": "Mana",
-  "quests_completed": 513,
+  "quests_completed": 533,
   "professions": {
     "primary": [
       {
         "name": "Kürschnerei",
-        "skill": 225,
+        "skill": 239,
         "max": 300
       },
       {
         "name": "Kräuterkunde",
-        "skill": 213,
+        "skill": 232,
         "max": 300
       }
     ],
@@ -130,10 +130,10 @@
     },
     {
       "slot": "Hände",
-      "name": "Schwarzwelpenhandschuhe",
+      "name": "Tigerjäger-Handschuhe",
       "level": 0,
       "quality": "uncommon",
-      "id": 1302
+      "id": 4107
     },
     {
       "slot": "Ring 1",
@@ -174,30 +174,30 @@
   "reputations": [
     {
       "name": "Darnassus",
-      "standing": "Wohlwollend",
-      "tier": 5,
-      "value": 11928,
-      "max": 12000
+      "standing": "Respektvoll",
+      "tier": 6,
+      "value": 41,
+      "max": 21000
     },
     {
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 4980,
+      "value": 5430,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 1941,
+      "value": 2053,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 5722,
+      "value": 5835,
       "max": 6000
     },
     {
@@ -218,35 +218,35 @@
       "name": "Booty Bay",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1112,
+      "value": 1450,
       "max": 3000
     },
     {
       "name": "Ratchet",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1100,
+      "value": 1287,
       "max": 3000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 912,
+      "value": 1087,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 912,
+      "value": 1087,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 912,
+      "value": 1087,
       "max": 3000
     },
     {
@@ -267,7 +267,7 @@
       "name": "Blutsegelbukaniere",
       "standing": "Hasserfüllt",
       "tier": 0,
-      "value": 33500,
+      "value": 31875,
       "max": 36000
     }
   ]
