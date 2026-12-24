@@ -19,7 +19,7 @@
       {{- with site.GetPage .page }}
       <a class="card card-link" href="{{ .RelPermalink }}">
         <strong class="card-name">/{{ path.Base .RelPermalink }}</strong>
-        <span class="card-text">{{ .Params.summary | default .Description }}</span>
+        <span class="card-text">{{ .RawSummary | default .Description }}</span>
       </a>
       {{- end }}
       {{- end }}
