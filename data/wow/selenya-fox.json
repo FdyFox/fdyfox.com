@@ -1,8 +1,8 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-23T22:48:20+01:00",
-  "last_login": "2026-12-23T12:44:00+01:00",
+  "updated": "2026-12-25T00:57:07+01:00",
+  "last_login": "2026-12-25T00:53:39+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
@@ -32,17 +32,17 @@
     "armor": 766
   },
   "power_type": "Mana",
-  "quests_completed": 533,
+  "quests_completed": 548,
   "professions": {
     "primary": [
       {
         "name": "Kürschnerei",
-        "skill": 239,
+        "skill": 243,
         "max": 300
       },
       {
         "name": "Kräuterkunde",
-        "skill": 232,
+        "skill": 238,
         "max": 300
       }
     ],
@@ -176,29 +176,29 @@
       "name": "Darnassus",
       "standing": "Respektvoll",
       "tier": 6,
-      "value": 41,
+      "value": 291,
       "max": 21000
     },
     {
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 5430,
+      "value": 6373,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2053,
+      "value": 2360,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
-      "standing": "Freundlich",
-      "tier": 4,
-      "value": 5835,
-      "max": 6000
+      "standing": "Wohlwollend",
+      "tier": 5,
+      "value": 85,
+      "max": 12000
     },
     {
       "name": "Gelkisklan",
@@ -261,6 +261,13 @@
       "standing": "Neutral",
       "tier": 3,
       "value": 175,
+      "max": 3000
+    },
+    {
+      "name": "Kirin Tor",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 10,
       "max": 3000
     },
     {
