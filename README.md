@@ -5,7 +5,7 @@ Persönliche Website von Ferdinand Berger — gebaut mit [Hugo](https://gohugo.i
 ## Voraussetzungen
 
 - [mise](https://mise.jdx.dev/) - installiert die in `mise.toml` festgelegte Hugo-Version (`mise install`)
-- `lftp` für FTP-Deployment
+- `rsync` und ein SSH-Zugang zum Webspace für das Deployment
 - Docker (optional) - für die Kommentare in der lokalen Entwicklung (PHP-Container)
 
 ## Lokale Entwicklung
@@ -45,7 +45,8 @@ Notizen fürs Logbuch lassen sich unterwegs per Telegram-Bot schreiben: `make te
 
 ```bash
 cp .env.example .env   # einmalig, Werte ausfüllen
-make deploy            # baut die Seite und lädt sie per FTP hoch (deploy.sh)
+make deploy            # baut die Seite und lädt sie per rsync hoch (deploy.sh)
+./deploy.sh --dry-run  # zeigt nur, was sich auf dem Server ändern würde
 ```
 
 ### Automatisch

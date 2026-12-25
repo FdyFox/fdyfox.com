@@ -1,4 +1,5 @@
 #!/bin/bash
+# Baut die Seite und lädt sie per rsync hoch. Nur anzeigen, was sich ändern würde: ./deploy.sh --dry-run
 set -e
 
 if [ ! -f .env ]; then
@@ -7,8 +8,10 @@ if [ ! -f .env ]; then
 fi
 
 source .env
+: "${SSH_TARGET:?fehlt in .env}" "${SSH_KEY_FILE:?fehlt in .env}"
 
 echo "→ Seite wird gebaut..."
+rm -rf public  # keine Reste aus früheren Builds hochladen
 hugo --minify
 
 if [ -n "$COMMENT_ADMIN_PASSWORD" ]; then
@@ -17,11 +20,15 @@ else
   echo "⚠ COMMENT_ADMIN_PASSWORD fehlt in .env, die Kommentar-Verwaltung wird deaktiviert"
 fi
 
-echo "→ Upload via FTP..."
-lftp -c "
-  set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate yes;
-  open ftp://$FTP_USER:$FTP_PASS@$FTP_HOST;
-  mirror --reverse --delete --exclude ^kommentare/daten/ --exclude ^\.ftp-deploy-sync-state\.json$ --parallel=8 --verbose public/ $FTP_PATH
-"
+echo "→ Upload via rsync..."
+# Gleiche Optionen wie in .github/workflows/deploy.yml: nur geänderte Dateien, Kommentare bleiben unangetastet
+rsync -rzc --delete-delay --delay-updates --itemize-changes "$@" \
+  --exclude=/kommentare/daten/ \
+  -e "ssh -i $SSH_KEY_FILE -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=20" \
+  public/ "${SSH_TARGET%/}/"
 
-echo "✓ Deploy abgeschlossen."
+if [[ " $* " == *" --dry-run "* ]]; then
+  echo "✓ Probelauf abgeschlossen, auf dem Server wurde nichts geändert."
+else
+  echo "✓ Deploy abgeschlossen."
+fi

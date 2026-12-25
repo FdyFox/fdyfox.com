@@ -41,7 +41,7 @@ help:
 	@echo "  make kommentare-seed Dummy-Kommentare in die Dev-Datenbank schreiben"
 	@echo "  make build          Seite bauen (public/)"
 	@echo "  make clean          public/ löschen"
-	@echo "  make deploy         Bauen und per FTP deployen"
+	@echo "  make deploy         Bauen und per rsync deployen"
 	@echo "  make hoerbuecher    Hörbuch-Daten aus Audiobookshelf holen"
 	@echo "  make wow            WoW-Forever-Charaktere aus der Blizzard API holen"
 	@echo "  make telegram       Telegram-Notizen als Stichpunkte ins Logbuch holen"
