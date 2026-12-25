@@ -1,3 +1,7 @@
-{{- /* Sternewertung 0–5 (halbe Sterne erlaubt). Parameter: Zahl */ -}}
-{{- $r := math.Min 5 (math.Max 0 (float .)) }}
-<span class="bg-stars" role="img" aria-label="{{ lang.FormatNumber 1 $r }} von 5 Sternen" title="{{ lang.FormatNumber 1 $r }} von 5" style="{{ printf "--r: %v" $r | safeCSS }}">★★★★★</span>
+{{- /* Sternewertung 0–5 (halbe Sterne erlaubt). Parameter: Zahl
+       Ausnahme für Überflieger: bis 6, dann erscheint ein sechster Stern ("6 von 5") */ -}}
+{{- $r := math.Min 6 (math.Max 0 (float .)) }}
+{{- $n := cond (gt $r 5) 6 5 }}
+{{- /* Das CSS färbt --r × 20 % der Breite ein, deshalb bei sechs Sternen umrechnen */}}
+{{- $anteil := cond (gt $r 5) (div (mul $r 5) 6.0) $r }}
+<span class="bg-stars" role="img" aria-label="{{ lang.FormatNumber 1 $r }} von 5 Sternen" title="{{ lang.FormatNumber 1 $r }} von 5" style="{{ printf "--r: %v" $anteil | safeCSS }}">{{ strings.Repeat $n "★" }}</span>

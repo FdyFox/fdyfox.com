@@ -1,12 +1,20 @@
 {{- define "main" }}
-{{- /* Wiki-Film: Steckbrief aus .Params.film, Sichtungen aus .Params.gesehen */}}
-{{- $f := .Params.film | default dict }}
+{{- /* Wiki-Film oder -Serie: Steckbrief aus .Params.film bzw. .Params.serie, Sichtungen aus .Params.gesehen */}}
+{{- $f := or .Params.film .Params.serie | default dict }}
+{{- /* TMDB trennt Filme (movie) und Serien (tv). Mehrteiler führt es oft als Serie: dann tmdb_art: tv beim Film */}}
+{{- $tmdbArt := $f.tmdb_art | default (cond (isset .Params "serie") "tv" "movie") }}
 {{- $w := partial "brettspiel_wertung.html" . }}
 {{- $gesehen := slice }}
 {{- range .Params.gesehen }}
-{{- $gesehen = $gesehen | append (merge . (dict "datum" (time.AsTime .datum))) }}
+{{- /* Sortiert wird nach dem Datum des Eintrags, sonst nach dem der neuesten Folge. Ganz ohne Datum: ans Ende, in der Reihenfolge der Datei */}}
+{{- $datum := time.AsTime (.datum | default "0001-01-01") }}
+{{- $sort := $datum }}
+{{- if not .datum }}
+{{- range .folgen }}{{ if reflect.IsMap . }}{{ with .datum }}{{ $d := time.AsTime . }}{{ if $d.After $sort }}{{ $sort = $d }}{{ end }}{{ end }}{{ end }}{{ end }}
 {{- end }}
-{{- if $gesehen }}{{ $gesehen = sort $gesehen "datum" "desc" }}{{ end }}
+{{- $gesehen = $gesehen | append (merge . (dict "datum" $datum "sortierung" $sort)) }}
+{{- end }}
+{{- if $gesehen }}{{ $gesehen = sort $gesehen "sortierung" "desc" }}{{ end }}
 <article class="post-single wiki-page film">
   <header class="post-header">
     {{ partial "wiki_breadcrumbs.html" . }}
@@ -35,11 +43,21 @@
           </div>
           {{- end }}
 
+          {{- if not $w.gesamt }}
+          {{- $offen := $w.text | default "noch offen" }}
+          <div class="film-rating" id="bewertung">
+            {{ partial "sterne_offen.html" $offen }}
+            <span class="film-rating-offen">{{ $offen }}</span>
+          </div>
+          {{- end }}
+
           {{- /* Eckdaten als Zeile; FSK 0 ist ein gültiger Wert, deshalb nicht per "with" */}}
           {{- $fsk := printf "%v" $f.fsk }}
           <div class="film-meta">
             {{- with $f.jahr }}<span>{{ . }}</span>{{ end }}
-            {{- with $f.laufzeit }}<span>{{ . }} min.</span>{{ end }}
+            {{- with $f.staffeln }}<span>{{ . }} {{ cond (eq . 1) "Staffel" "Staffeln" }}</span>{{ end }}
+            {{- with $f.folgen }}<span>{{ . }} {{ cond (eq . 1) "Folge" "Folgen" }}</span>{{ end }}
+            {{- with $f.laufzeit }}<span>{{ . }} min.{{ if $f.folgen }} pro Folge{{ end }}</span>{{ end }}
             {{- if not (in (slice "" "<nil>") $fsk) }}<span class="film-fsk film-fsk-{{ $fsk }}" title="Freigegeben ab {{ $fsk }} Jahren">FSK {{ $fsk }}</span>{{ end }}
           </div>
           {{- with $f.genres }}
@@ -49,15 +67,17 @@
 
         <dl class="film-facts">
           {{- with $f.originaltitel }}{{ if ne . $.Title }}<dt>Originaltitel</dt><dd>{{ . }}</dd>{{ end }}{{ end }}
+          {{- with $f.idee }}<dt>Idee</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
           {{- with $f.regie }}<dt>Regie</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
           {{- with $f.drehbuch }}<dt>Drehbuch</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
           {{- with $f.darsteller }}<dt>Darsteller</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
+          {{- with $f.sender }}<dt>Sender</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
           {{- with $f.land }}<dt>{{ cond (gt (len .) 1) "Länder" "Land" }}</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
         </dl>
 
         {{- if or $f.tmdb $f.imdb }}
         <div class="film-links">
-          {{- with $f.tmdb }}<a class="bg-bgg" href="https://www.themoviedb.org/movie/{{ . }}" target="_blank" rel="noopener">TMDB →</a>{{ end }}
+          {{- with $f.tmdb }}<a class="bg-bgg" href="https://www.themoviedb.org/{{ $tmdbArt }}/{{ . }}" target="_blank" rel="noopener">TMDB →</a>{{ end }}
           {{- with $f.imdb }}<a class="bg-bgg" href="https://www.imdb.com/title/{{ . }}/" target="_blank" rel="noopener">IMDb →</a>{{ end }}
         </div>
         {{- end }}
@@ -67,15 +87,57 @@
     {{- partial "anchored_headings.html" .Content -}}
 
     {{- if $gesehen }}
-    <h2 id="gesehen">Gesehen</h2>
+    {{- /* Serien: Fortschritt aus den gesehenen Folgen. Ohne Folgenangabe (ganze Staffel) zählt folgen_je_staffel, fehlt das auch: keine Anzeige */}}
+    {{- $folgen := slice }}
+    {{- $zaehlbar := gt (int ($f.folgen | default 0)) 0 }}
+    {{- range $s := $gesehen }}
+    {{- $nrn := $s.folgen }}
+    {{- if not $nrn }}
+    {{- with index ($f.folgen_je_staffel | default slice) (sub (int ($s.staffel | default 0)) 1) }}{{ $nrn = seq . }}{{ else }}{{ $zaehlbar = false }}{{ end }}
+    {{- end }}
+    {{- range $nrn }}
+    {{- $nr := . }}{{ if reflect.IsMap . }}{{ $nr = .nr }}{{ end }}
+    {{- $folgen = $folgen | append (printf "%v-%v" $s.staffel $nr) }}
+    {{- end }}
+    {{- end }}
+    <h2 id="gesehen">Gesehen{{ if $zaehlbar }} <span class="bg-count">{{ len (uniq $folgen) }} von {{ $f.folgen }} Folgen</span>{{ end }}</h2>
     <ol class="film-seen">
       {{- range $gesehen }}
       <li>
         <div class="film-seen-head">
+          {{- if gt .datum.Year 1 }}
           <time datetime="{{ .datum.Format "2006-01-02" }}">{{ .datum | time.Format "02.01.2006" }}</time>
+          {{- end }}
+          {{- with .staffel }}<span class="film-seen-wo">Staffel {{ . }}</span>{{ end }}
+          {{- /* folgen: Kurzform [1, 2] als Schildchen, ausführlich (nr, titel, bewertung, …) als Liste darunter */}}
+          {{- $kurz := slice }}{{ $lang := slice }}
+          {{- range .folgen }}{{ if reflect.IsMap . }}{{ $lang = $lang | append . }}{{ else }}{{ $kurz = $kurz | append . }}{{ end }}{{ end }}
+          {{- with $kurz }}<span class="film-seen-wo">{{ cond (eq (len .) 1) "Folge" "Folgen" }} {{ delimit . ", " " und " }}</span>{{ end }}
           {{- with .wo }}<span class="film-seen-wo">{{ . }}</span>{{ end }}
+          {{- with .bewertung }}{{ partial "brettspiel_sterne.html" . }}{{ end }}
         </div>
         {{- with .notiz }}<div class="film-seen-note">{{ . | $.RenderString }}</div>{{ end }}
+        {{- with $lang }}
+        {{- /* Kopfzeile: Wertung und Datum nur, wenn mindestens eine Folge sie hat */}}
+        {{- $mitWertung := false }}{{ $mitDatum := false }}
+        {{- range . }}{{ if .bewertung }}{{ $mitWertung = true }}{{ end }}{{ if .datum }}{{ $mitDatum = true }}{{ end }}{{ end }}
+        <div class="film-seen-folgen">
+          <div class="film-folge film-folge-kopf">
+            <span class="film-folge-titel">Folge</span>
+            {{- if $mitWertung }}<span class="film-folge-wertung">Wertung</span>{{ end }}
+            {{- if $mitDatum }}<span class="film-folge-datum">Gesehen am</span>{{ end }}
+          </div>
+          {{- range . }}
+          <div class="film-folge">
+            <span class="film-folge-nr">{{ .nr }}</span>
+            <span>{{ .titel | default (printf "Folge %v" .nr) }}</span>
+            {{- with .bewertung }}{{ partial "brettspiel_sterne.html" . }}{{ end }}
+            {{- with .datum }}<time datetime="{{ time.Format "2006-01-02" . }}">{{ time.Format "02.01.2006" . }}</time>{{ end }}
+            {{- with .notiz }}<div class="film-folge-notiz">{{ . | $.RenderString }}</div>{{ end }}
+          </div>
+          {{- end }}
+        </div>
+        {{- end }}
       </li>
       {{- end }}
     </ol>

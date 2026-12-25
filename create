@@ -7,6 +7,7 @@
   ./create page <name>                 Einzelne Seite
   ./create brettspiel <name> [bgg-id]  Brettspiel, Steckbrief von BoardGameGeek
   ./create film <name> [tmdb-id]       Film, Steckbrief und Poster von TMDB
+  ./create serie <name> [tmdb-id]      Serie, Steckbrief und Poster von TMDB
 
 Namen mit Leerzeichen in Anführungszeichen: ./create film "Plötzlich Prinzessin 2"
 """
@@ -60,6 +61,10 @@ def film(*args):
     sys.exit(subprocess.run([sys.executable, ROOT / "scripts/film-neu.py", *args], env=ENV).returncode)
 
 
+def serie(*args):
+    film("--serie", *args)
+
+
 # Art: (Funktion, Beschreibung, Frage nach dem Namen, Name Pflicht, Frage nach der ID)
 ARTEN = {
     "logbuch":     (logbuch,     "Logbuch-Eintrag",    "Name (leer = heute)",  False, None),
@@ -68,6 +73,7 @@ ARTEN = {
     "page":        (page,        "Einzelne Seite",      "Name",                True,  None),
     "brettspiel":  (brettspiel,  "Brettspiel (BGG)",    "Name",                True,  "BGG-ID (leer = suchen)"),
     "film":        (film,        "Film (TMDB)",         "Titel",               True,  "TMDB-ID (leer = suchen)"),
+    "serie":       (serie,       "Serie (TMDB)",        "Titel",               True,  "TMDB-ID (leer = suchen)"),
 }
 
 
@@ -109,7 +115,7 @@ def main():
     func, _, frage, pflicht, _ = ARTEN[art]
     if pflicht and not rest:
         sys.exit(f"{frage} fehlt. Beispiel: ./create {art} …")
-    if art in ("brettspiel", "film"):
+    if art in ("brettspiel", "film", "serie"):
         return func(*rest)
     # Ohne Anführungszeichen getippte Wörter zu einem Namen zusammenfassen
     func(" ".join(rest).replace(" ", "-") if rest else None)

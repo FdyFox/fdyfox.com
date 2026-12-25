@@ -3,7 +3,7 @@ title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 description: ""
 date: {{ .Date }}
 draft: true
-# Bewertung 1–5 (halbe erlaubt)
+# Bewertung 1–5 (halbe erlaubt) oder Text, z. B. noch offen
 bewertung:
 # Steckbrief – leere Felder werden nicht angezeigt
 film:

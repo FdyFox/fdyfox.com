@@ -1,11 +1,13 @@
 {{- /* Bewertung eines Brettspiels nach Kriterien.
        .Params.bewertung ist entweder eine Zahl (nur Gesamtwertung) oder eine Map
        mit den Kriterien aus dem Brettspiele-_index.md (optional "gesamt" als Override).
-       Rückgabe: dict "gesamt" (Zahl oder false) "einzeln" (slice von dict key/name/wert) */ -}}
+       Text statt Zahl (z. B. "noch offen") wird als Hinweis angezeigt.
+       Rückgabe: dict "gesamt" (Zahl oder false) "einzeln" (slice von dict key/name/wert) "text" (String) */ -}}
 {{- $b := .Params.bewertung }}
 {{- $kriterien := .Parent.Params.kriterien | default slice }}
 {{- $einzeln := slice }}
 {{- $gesamt := false }}
+{{- $text := "" }}
 {{- if reflect.IsMap $b }}
 {{- $summe := 0.0 }}{{ $n := 0 }}
 {{- range $kriterien }}
@@ -15,7 +17,9 @@
 {{- end }}
 {{- if not $n }}{{ $einzeln = slice }}{{ end }}
 {{- with $b.gesamt }}{{ $gesamt = float . }}{{ else }}{{ if $n }}{{ $gesamt = div $summe $n }}{{ end }}{{ end }}
+{{- else if and $b (not (findRE `^[0-9.]+$` (string $b))) }}
+{{- $text = string $b }}
 {{- else if $b }}
 {{- $gesamt = float $b }}
 {{- end }}
-{{- return dict "gesamt" $gesamt "einzeln" $einzeln }}
+{{- return dict "gesamt" $gesamt "einzeln" $einzeln "text" $text }}

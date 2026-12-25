@@ -28,6 +28,7 @@ Die Seite ist dann unter [http://localhost:1313](http://localhost:1313) erreichb
 ./create page ueber-mich                   # Einzelne Seite
 ./create brettspiel azul [bgg-id]          # Brettspiel, Steckbrief von BoardGameGeek
 ./create film "Plötzlich Prinzessin 2"     # Film, Steckbrief und Poster von TMDB (optional mit TMDB-ID)
+./create serie "Harry Potter"              # Serie, ebenfalls von TMDB
 ```
 
 Namen mit Leerzeichen gehören in Anführungszeichen. Server, Build, Deploy und Sync laufen weiter über `make` (`make help`).

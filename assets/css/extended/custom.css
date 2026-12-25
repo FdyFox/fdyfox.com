@@ -1641,6 +1641,7 @@ code {
   color: var(--primary);
   font-variant-numeric: tabular-nums;
 }
+.film-rating-offen { font-size: 0.85rem; font-style: italic; color: var(--secondary); }
 .film-score span { font-size: 0.85rem; font-weight: normal; color: var(--secondary); }
 .film-meta,
 .film-genres { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.9rem; }
@@ -1724,6 +1725,41 @@ code {
   color: var(--primary);
   font-family: inherit;
 }
+.film-seen-head .bg-stars,
+.film-seen-folgen .bg-stars {
+  font-size: 1rem;
+  line-height: 1;
+  background: linear-gradient(90deg, var(--accent2) calc(var(--r) * 20%), color-mix(in srgb, var(--secondary) 35%, transparent) 0);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+/* Folgen als Raster über alle Zeilen: Nummer, Titel, Sterne und Datum stehen untereinander */
+.film-seen-folgen {
+  display: grid;
+  /* letzte Spalte nimmt den Rest, damit Notizen die volle Breite haben */
+  grid-template-columns: auto minmax(0, max-content) auto 1fr;
+  gap: 0.45rem 0.8rem;
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.film-folge { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: baseline; }
+/* Feste Spalten, damit nichts nachrückt, wenn Wertung oder Datum fehlen */
+.film-folge-titel { grid-column: 1 / 3; }
+.film-folge .bg-stars,
+.film-folge-wertung { grid-column: 3; }
+.film-folge-datum { grid-column: 4; }
+.film-folge-kopf { font-size: 0.8rem; color: var(--secondary); }
+.film-folge time { grid-column: 4; font-size: 0.8rem; color: var(--secondary); font-variant-numeric: tabular-nums; }
+/* width 0 + min-width: lange Notizen verbreitern die Spalten nicht */
+.film-folge-notiz { grid-column: 2 / -1; width: 0; min-width: 100%; font-size: 0.9rem; line-height: 1.45; color: var(--secondary); }
+.film-folge-notiz > :last-child { margin-bottom: 0; }
+.film-folge-nr {
+  min-width: 1.4rem;
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  font-size: 0.8rem;
+  color: var(--accent2);
+}
 .film-seen-note {
   margin-top: 0.25rem;
   font-size: 0.95rem;
@@ -1802,6 +1838,9 @@ code {
 /* Werte-Spalten zentriert: Kopf steht mittig über dem Wert (bei Wertung über Sternen + Zahl) */
 .brettspiele .post-content table.bg-table .bg-num,
 .filme .post-content table.bg-table .bg-num { width: 1%; white-space: nowrap; text-align: center; }
+/* Rechtsbündig: Zahlen und Sterne stehen untereinander, ein sechster Stern ragt nur links heraus */
+.filme .post-content table.bg-table td.film-wertung { text-align: right; }
+.film-wertung .bg-score { display: inline-block; min-width: 1.6em; text-align: center; }
 .brettspiele .post-content table.bg-table tbody tr:hover td,
 .filme .post-content table.bg-table tbody tr:hover td { background: var(--entry); }
 /* Spielnamen als Links erkennbar: Linkfarbe, Unterstreichung beim Überfahren */

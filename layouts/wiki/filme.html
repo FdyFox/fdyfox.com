@@ -1,5 +1,8 @@
 {{- define "main" }}
-{{- /* Wiki-Filme: Übersicht aller Filme mit Eckdaten und Wertung */}}
+{{- /* Wiki-Filme und -Serien: Übersicht mit Eckdaten und Wertung (Serien: "serien: true" im _index.md) */}}
+{{- $serien := .Params.serien | default false }}
+{{- $name := cond $serien "Serie" "Film" }}
+{{- $namen := cond $serien "Serien" "Filme" }}
 {{- $rows := slice }}
 {{- range .RegularPages.ByTitle }}
 {{- $rows = $rows | append (dict "page" . "w" (partial "brettspiel_wertung.html" .)) }}
@@ -17,22 +20,22 @@
     {{ .Content }}
 
     {{- if not $rows }}
-    <p>Noch keine Filme - <code>./create film &lt;name&gt;</code> ausführen.</p>
+    <p>Noch keine {{ $namen }} - <code>./create {{ lower $name }} &lt;name&gt;</code> ausführen.</p>
     {{- else }}
-    <h2 id="sammlung">Sammlung <span class="bg-count">{{ len $rows }} {{ cond (eq (len $rows) 1) "Film" "Filme" }}</span></h2>
+    <h2 id="sammlung">Sammlung <span class="bg-count">{{ len $rows }} {{ cond (eq (len $rows) 1) $name $namen }}</span></h2>
     <div class="bg-table-wrap">
       <table class="bg-table">
         <thead>
-          <tr><th>Film</th><th class="bg-num">Jahr</th><th class="bg-num">Laufzeit</th><th class="bg-num">Wertung</th></tr>
+          <tr><th>{{ $name }}</th><th class="bg-num">Jahr</th><th class="bg-num">{{ cond $serien "Staffeln" "Laufzeit" }}</th><th class="bg-num">Wertung</th></tr>
         </thead>
         <tbody>
           {{- range $rows }}
-          {{- $f := .page.Params.film | default dict }}
+          {{- $f := or .page.Params.film .page.Params.serie | default dict }}
           <tr>
             <td><a href="{{ .page.Permalink }}">{{ .page.Title }}</a></td>
             <td class="bg-num">{{ $f.jahr }}</td>
-            <td class="bg-num">{{ with $f.laufzeit }}{{ . }} min.{{ end }}</td>
-            <td class="bg-num">{{ with .w.gesamt }}{{ partial "brettspiel_sterne.html" . }}<span class="bg-score">{{ lang.FormatNumber 1 . }}</span>{{ else }}–{{ end }}</td>
+            <td class="bg-num">{{ if $serien }}{{ $f.staffeln }}{{ else }}{{ with $f.laufzeit }}{{ . }} min.{{ end }}{{ end }}</td>
+            <td class="bg-num film-wertung">{{ with .w.gesamt }}{{ partial "brettspiel_sterne.html" . }}<span class="bg-score">{{ lang.FormatNumber 1 . }}</span>{{ else }}{{ partial "sterne_offen.html" (.w.text | default "noch offen") }}<span class="bg-score">–</span>{{ end }}</td>
           </tr>
           {{- end }}
         </tbody>
