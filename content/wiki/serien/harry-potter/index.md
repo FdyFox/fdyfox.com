@@ -31,7 +31,7 @@ gesehen:
         datum: 2026-12-25
         bewertung: 5
         notiz: |-
-          Die Folge fängt etwas gruselig an, aber es ist "nichts Schlimmes" zu sehen
+          Die Folge fängt etwas gruselig an, aber es ist nichts Schlimmes zu sehen.
       - nr: 2
         titel: "Der Sprechende Hut"
         datum: 2026-12-25

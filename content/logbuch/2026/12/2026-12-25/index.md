@@ -27,7 +27,7 @@ Jetzt heißt es leider warten: Erst am 04.01.2027 geht es endlich weiter. Bis da
 
 ## Klemmbausteine: Who-Ville ist aufgebaut
 
-Lange hat das ["Who-Ville Mini-Diorama" von gestern](/logbuch/2026-12-24/#bescherung-nachschub-an-klemmbausteinen) nicht in der Packung gelegen: Heute habe ich das Dorf von BlueBrixx aufgebaut. Etwas über zwei Stunden hat das gedauert, und es hat richtig Spaß gemacht.
+Lange hat das ["Who-Ville Mini-Diorama" von gestern](/logbuch/2026-12-24/#bescherung-nachschub-an-klemmbausteinen) nicht in der Packung gelegen: Heute habe ich das Dorf von BlueBrixx aufgebaut. Etwas über zwei Stunden hat das gedauert, und der Aufbau war ein richtiger Spaß.
 
 {{< galerie >}}
 ![Who-Ville samt Anleitung](who_ville_1.jpg)
