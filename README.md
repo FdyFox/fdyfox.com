@@ -52,14 +52,13 @@ make deploy            # baut die Seite und lädt sie per FTP hoch (deploy.sh)
 
 Bei jedem Push auf `main` wird die Seite automatisch via GitHub Actions gebaut und deployed.
 
-FTP-Zugangsdaten müssen als GitHub Secrets hinterlegt sein:
+Der Upload läuft per rsync über SSH und überträgt nur geänderte Dateien. Dafür müssen diese GitHub Secrets hinterlegt sein:
 
 | Secret | Beschreibung |
 |---|---|
-| `FTP_HOST` | FTP-Server |
-| `FTP_USER` | Benutzername |
-| `FTP_PASS` | Passwort |
-| `FTP_PATH` | Zielpfad auf dem Server |
+| `SSH_KEY` | Privater SSH-Schlüssel, nur für das Deployment |
+| `SSH_KNOWN_HOSTS` | Host-Schlüssel des Servers (Ausgabe von `ssh-keyscan`, Fingerprint vorher prüfen) |
+| `SSH_TARGET` | Ziel als `benutzer@host:/pfad/zur/webseite` |
 | `COMMENT_ADMIN_PASSWORD` | Passwort für die Kommentar-Verwaltung (siehe [Kommentare](#kommentare)) |
 
 ### Updates
@@ -94,7 +93,7 @@ Aktiviert werden die Kommentare pro Sektion im `_index.md` mit `cascade.params.c
 ### Auf dem Server
 
 - `kommentare/config.php` wird beim Deploy von `scripts/kommentare-config.sh` aus `COMMENT_ADMIN_PASSWORD` erzeugt (GitHub-Secret bzw. `.env` bei `./deploy.sh`) und enthält nur den Hash des Passworts. Dafür braucht der Deploy Docker. Ohne Passwort ist nur die Verwaltung gesperrt, kommentieren geht trotzdem.
-- `kommentare/daten/` enthält die SQLite-Datenbank und das Salz für die IP-Hashes. Der Ordner wird beim ersten Kommentar angelegt und beim Deploy per `lftp --exclude` nicht angefasst. Neue Spalten ergänzt `lib.php` beim nächsten Zugriff selbst.
+- `kommentare/daten/` enthält die SQLite-Datenbank und das Salz für die IP-Hashes. Der Ordner wird beim ersten Kommentar angelegt und beim Deploy per `--exclude` nicht angefasst. Neue Spalten ergänzt `lib.php` beim nächsten Zugriff selbst.
 - **Kein Backup:** Die Kommentare liegen nur auf dem Webspace und nicht im Repo.
 
 ### Schutz

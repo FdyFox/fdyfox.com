@@ -5,6 +5,10 @@ on:
     branches: [main]
   pull_request:
 
+# Deployments nacheinander, sonst überschreibt ein älteres womöglich ein neueres
+concurrency:
+  group: deploy-${{ github.ref }}
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -46,29 +50,22 @@ jobs:
             echo "::warning::COMMENT_ADMIN_PASSWORD fehlt, die Kommentar-Verwaltung ist deaktiviert"
           fi
 
-      # server-dir muss mit / enden, egal wie FTP_PATH hinterlegt ist
-      - name: Prepare FTP path
-        if: github.event_name == 'push'
-        id: ftp
-        env:
-          FTP_PATH: ${{ secrets.FTP_PATH }}
-        run: echo "dir=${FTP_PATH%/}/" >> "$GITHUB_OUTPUT"
-
-      # Lädt nur Dateien hoch, deren Inhalt sich geändert hat, und löscht nur, was
-      # weggefallen ist. Grundlage ist eine Liste mit Prüfsummen auf dem Server
-      # (.ftp-deploy-sync-state.json). Dateien, die nie über die Action hochgeladen
-      # wurden (z.B. kommentare/daten/), fasst sie nicht an.
+      # Überträgt per rsync nur Dateien, deren Inhalt sich geändert hat (Prüfsummen), und löscht,
+      # was im Build nicht mehr vorkommt. Ausgenommen sind die gespeicherten Kommentare.
+      # Neue Dateien werden erst am Ende gesammelt eingesetzt, damit die Seite nie halb aktualisiert ist.
       # Bei Pull Requests (z.B. Renovate-Updates) nur testweise bauen
-      - name: Deploy via FTP
+      - name: Deploy via rsync
         if: github.event_name == 'push'
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
-        with:
-          server: ${{ secrets.FTP_HOST }}
-          username: ${{ secrets.FTP_USER }}
-          password: ${{ secrets.FTP_PASS }}
-          protocol: ftps
-          security: strict
-          local-dir: ./public/
-          server-dir: ${{ steps.ftp.outputs.dir }}
-          exclude: |
-            kommentare/daten/**
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          SSH_TARGET: ${{ secrets.SSH_TARGET }}  # benutzer@host:/pfad/zur/webseite
+        run: |
+          : "${SSH_KEY:?fehlt}" "${SSH_KNOWN_HOSTS:?fehlt}" "${SSH_TARGET:?fehlt}"
+          test -s public/index.html
+          install -m 700 -d ~/.ssh
+          (umask 077; printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy; printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/deploy_hosts)
+          rsync -rzc --delete-delay --delay-updates --stats \
+            --exclude=/kommentare/daten/ \
+            -e "ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/deploy_hosts -o ConnectTimeout=20" \
+            public/ "${SSH_TARGET%/}/"
