@@ -1,7 +1,7 @@
 ---
 title: "25.11.2026"
 date: 2026-11-25T23:10:00+01:00
-tags: ["familie", "gesundheit", "kino"]
+tags: ["familie", "gesundheit", "filme"]
 draft: false
 ---
 

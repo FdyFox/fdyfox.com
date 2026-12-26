@@ -1,7 +1,7 @@
 ---
 title: "05.12.2026"
 date: 2026-12-05T23:00:00+01:00
-tags: ["familie", "3d-druck", "selfhosting", "gaming"]
+tags: ["familie", "3d-druck", "selfhosting", "wow"]
 draft: false
 ---
 

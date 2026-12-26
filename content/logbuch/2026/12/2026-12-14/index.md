@@ -1,7 +1,7 @@
 ---
 title: "14.12.2026"
 date: 2026-12-14T23:00:00+01:00
-tags: ["familie", "haus", "gaming"]
+tags: ["familie", "haus", "wow"]
 draft: false
 ---
 

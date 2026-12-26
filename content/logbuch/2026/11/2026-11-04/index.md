@@ -1,7 +1,7 @@
 ---
 title: "04.11.2026"
 date: 2026-11-04T21:19:21+01:00
-tags: ["gesundheit", "garten", "photovoltaik", "gaming"]
+tags: ["gesundheit", "garten", "photovoltaik", "wow"]
 draft: false
 ---
 
