@@ -202,6 +202,11 @@ code {
 }
 .home-card-date { margin-top: auto; color: var(--secondary); font-size: 0.8rem; }
 
+/* Verwandte Beiträge unter dem Text */
+.passt-dazu { margin: 2.5rem 0 1.5rem; }
+.passt-dazu h2 { font-size: 1.25rem; margin: 0 0 0.9rem; }
+.passt-dazu .cards { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); margin: 0; }
+
 /* Startseite ASCII-Art */
 .home-info h1:empty { display: none; }
 .home-ascii {

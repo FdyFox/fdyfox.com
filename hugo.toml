@@ -190,6 +190,17 @@ weight = 6
 [permalinks.page]
 logbuch = "/logbuch/:contentbasename/"
 
+# "Passt dazu" unter Beiträgen (partial passt_dazu.html). Tags, die in mehr als der Hälfte
+# aller Beiträge vorkommen (familie, wow), sagen nichts aus und zählen deshalb nicht.
+[related]
+threshold = 1
+includeNewer = true
+toLower = true
+[[related.indices]]
+name = "tags"
+weight = 100
+cardinalityThreshold = 50
+
 [taxonomies]
 tag = "tags"
 category = "categories"

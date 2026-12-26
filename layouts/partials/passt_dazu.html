@@ -1,0 +1,18 @@
+{{- /* Bis zu drei verwandte Beiträge nach Tags, Gewichtung siehe [related] in hugo.toml */}}
+{{- if in site.Params.mainSections .Section }}
+{{- $pages := where site.RegularPages "Section" "in" site.Params.mainSections }}
+{{- with $pages.Related . | first 3 }}
+<aside class="passt-dazu" aria-labelledby="passt-dazu">
+  <h2 id="passt-dazu">Passt dazu</h2>
+  <div class="cards">
+    {{- range . }}
+    <a class="card card-link" href="{{ .RelPermalink }}">
+      <strong class="home-card-title">{{ .Title }}</strong>
+      <span class="home-card-text">{{ (partial "einstieg.html" .).text }}</span>
+      <span class="home-card-date">{{ range intersect $.Params.tags .Params.tags }}#{{ . }} {{ end }}</span>
+    </a>
+    {{- end }}
+  </div>
+</aside>
+{{- end }}
+{{- end }}
