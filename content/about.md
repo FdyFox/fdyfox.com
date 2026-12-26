@@ -29,7 +29,7 @@ Was ich gerade mache, steht unter [/now](/now/), womit ich arbeite unter [/uses]
   <div><span class="nf-title">ferdy@fdyfox.com</span></div>
   <div><span class="nf-hr">────────────────</span></div>
   <div><span class="nf-key">Name</span><span class="nf-sep">: </span><span class="nf-val">Ferdinand Berger</span></div>
-  <div><span class="nf-key">Alter</span><span class="nf-sep">: </span><span class="nf-val">40</span></div>
+  <div><span class="nf-key">Alter</span><span class="nf-sep">: </span><span class="nf-val">{{< alter "1985-07-12" >}}</span></div>
   <div><span class="nf-key">Geboren</span><span class="nf-sep">: </span><span class="nf-val">12.07.1985</span></div>
   <div><span class="nf-key">Beruf</span><span class="nf-sep">: </span><span class="nf-val">Linux-Systemadministrator</span></div>
   <div>&nbsp;</div>
@@ -57,4 +57,4 @@ Was ich gerade mache, steht unter [/now](/now/), womit ich arbeite unter [/uses]
 
 ## Diese Seite
 
-Gebaut mit [Hugo](https://gohugo.io/) und dem Theme [PaperMod](https://github.com/adityatelange/hugo-PaperMod), angepasst mit [Catppuccin](https://catppuccin.com/)-Farben. Statisches HTML, kein Tracking, keine Cookies. Deployment per FTP auf [all-inkl.com](https://all-inkl.com/).
+Gebaut mit [Hugo](https://gohugo.io/) und dem Theme [PaperMod](https://github.com/adityatelange/hugo-PaperMod), angepasst mit [Catppuccin](https://catppuccin.com/)-Farben. Statisches HTML, kein Tracking, keine Cookies. Deployment per rsync auf [all-inkl.com](https://all-inkl.com/).

@@ -78,4 +78,4 @@ categories:
         text: Wo es geht
 
   - name: Diese Seite
-    text: "[Hugo](https://gohugo.io/) mit dem Theme [PaperMod](https://github.com/adityatelange/hugo-PaperMod), gehostet bei [all-inkl.com](https://all-inkl.com/), deployt per FTP. Mehr dazu auf der [About-Seite](/about/)."
+    text: "[Hugo](https://gohugo.io/) mit dem Theme [PaperMod](https://github.com/adityatelange/hugo-PaperMod), gehostet bei [all-inkl.com](https://all-inkl.com/), deployt per rsync. Mehr dazu auf der [About-Seite](/about/)."

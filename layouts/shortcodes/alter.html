@@ -1,0 +1,5 @@
+{{- /* Alter in Jahren zum Zeitpunkt des Builds: {{< alter "1985-07-12" >}} */ -}}
+{{- $geboren := time.AsTime (.Get 0) -}}
+{{- $jahre := sub now.Year $geboren.Year -}}
+{{- if lt (now.Format "0102") ($geboren.Format "0102") }}{{ $jahre = sub $jahre 1 }}{{ end -}}
+{{- $jahre -}}
