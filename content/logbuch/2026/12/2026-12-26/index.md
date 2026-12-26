@@ -5,7 +5,7 @@ tags: ["familie", "gaming"]
 draft: false
 ---
 
-Am zweiten Weihnachtsfeiertag wurden bei uns Möbel gerückt, und in WoW gab es ein neues Level und mal wieder einen neuen Beruf.
+Am zweiten Weihnachtsfeiertag wurden bei uns Möbel gerückt. In WoW gab es außerdem ein neues Level und mal wieder einen anderen Beruf.
 
 ## Ein ruhiger Start
 
