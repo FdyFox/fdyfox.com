@@ -1,11 +1,11 @@
 ---
 title: "26.12.2026"
 date: 2026-12-26T22:00:00+01:00
-tags: ["familie", "wow"]
+tags: ["familie", "wow", "meta"]
 draft: false
 ---
 
-Am zweiten Weihnachtsfeiertag wurden bei uns Möbel gerückt. In WoW gab es außerdem ein neues Level und mal wieder einen anderen Beruf.
+Am zweiten Weihnachtsfeiertag wurden bei uns Möbel gerückt. In WoW gab es außerdem ein neues Level und mal wieder einen anderen Beruf, und auch die Startseite hier sieht jetzt anders aus.
 
 ## Ein ruhiger Start
 
@@ -26,3 +26,13 @@ Außerdem habe ich mal wieder den Beruf gewechselt. Nachdem Selenya [vor gut ein
 Warum der Wechsel? Ganz einfach: Ich denke, dass ich durch die Buffs der Alchemie langfristig mehr erreichen kann. Außerdem bekomme ich für Leder weniger Geld als für fertige Tränke.
 
 Jetzt muss ich mir nur noch eine Kräutertasche kaufen, die dann die Reagenzientasche ersetzt.
+
+## Neues auf der Seite: Auch hier wurde umgeräumt
+
+Nicht nur in Hannas Zimmer steht jetzt einiges woanders, auch die Startseite ist neu aufgeteilt. Oben findest du die [Bastelstube](/bastelstube/) als Karussell zum Durchblättern, darunter folgt das [Logbuch](/logbuch/). Bisher standen die Beiträge aus beiden Bereichen gemischt in einer Liste, da gingen die Anleitungen zwischen den täglichen Einträgen schnell unter.
+
+Die Vorschau der Beiträge ist außerdem kürzer geworden und zeigt nur noch den Einstieg. Und wenn du am Ende eines Beitrags angekommen bist, schlägt dir "Passt dazu" bis zu drei verwandte Einträge vor.
+
+Damit die Vorschläge auch wirklich passen, habe ich gleich noch die Tags aufgeräumt: [WoW](/tags/wow/) ist jetzt von den übrigen Spielen getrennt, und Kino gehört ab sofort zu den [Filmen](/tags/filme/).
+
+Eine Kleinigkeit zum Schluss: Auf der [About-Seite](/about/) wird mein Alter nun automatisch berechnet. Dort war ich nämlich immer noch 40 :)
