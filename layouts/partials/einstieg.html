@@ -1,0 +1,12 @@
+{{- /* Einstieg eines Beitrags als reiner Text: die Zusammenfassung bis zur ersten Überschrift
+       (oder bis zu Codeblock, Hinweiskasten, Bild). Steht davor kein Text, bleibt es bei der ganzen Zusammenfassung. */}}
+{{- $summary := string .Summary }}
+{{- $text := index (split (replaceRE `<(h[1-6]|pre|div|blockquote|figure|table)[ >]` "\x00" $summary) "\x00") 0 | plainify | htmlUnescape | strings.TrimSpace }}
+{{- $gekuerzt := false }}
+{{- if not $text }}
+  {{- $text = $summary | plainify | htmlUnescape | strings.TrimSpace }}
+  {{- $gekuerzt = .Truncated }}
+{{- else if not (findRE `<(h[1-6]|pre|div|blockquote|figure|table)[ >]` $summary 1) }}
+  {{- $gekuerzt = .Truncated }}
+{{- end }}
+{{- return dict "text" (replaceRE `\s+` " " $text) "gekuerzt" $gekuerzt }}
