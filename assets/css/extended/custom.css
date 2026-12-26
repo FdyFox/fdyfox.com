@@ -1,6 +1,5 @@
 /* Startseite - kein Mindestabstand */
 .first-entry.home-info { min-height: unset; margin-bottom: var(--gap); }
-.home-divider { margin: 0; }
 
 /* Catppuccin Latte (light mode) */
 :root {
@@ -155,6 +154,53 @@ code {
   font-weight: 700;
   font-size: 1.15em;
 }
+
+/* Startseite: neueste Anleitungen aus der Bastelstube */
+.home-section h2 { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 1.6rem; line-height: 1.3; margin: 0; }
+.home-section p { margin: 0.2rem 0 0; color: var(--secondary); font-size: 0.95rem; }
+.home-logbuch { margin: 3.5rem 0 1rem; }
+.home-section h2 a { color: var(--accent2); }
+.home-section h2 a:hover { color: var(--accent); }
+.karussell-kopf { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.karussell-pfeile { display: flex; gap: 0.4rem; }
+.karussell-pfeile[hidden] { display: none; }
+.karussell-pfeile button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  background: var(--entry);
+  border-radius: var(--radius);
+  color: var(--accent);
+  cursor: pointer;
+}
+.karussell-pfeile button:hover:not(:disabled) { color: var(--accent2); }
+.karussell-pfeile button:disabled { opacity: 0.35; cursor: default; }
+.karussell {
+  display: flex;
+  gap: 1rem;
+  margin: 0 0 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.karussell::-webkit-scrollbar { display: none; }
+/* Breite so, dass die nächste Karte immer angeschnitten zu sehen ist */
+.karussell .card { flex: 0 0 min(82%, 290px); scroll-snap-align: start; }
+.karussell .card:focus-visible { outline-offset: -2px; }
+.home-card-title { color: var(--primary); font-size: 1rem; line-height: 1.4; }
+.home-card-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  margin: 0.5rem 0 0.7rem;
+  color: var(--secondary);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.home-card-date { margin-top: auto; color: var(--secondary); font-size: 0.8rem; }
 
 /* Startseite ASCII-Art */
 .home-info h1:empty { display: none; }

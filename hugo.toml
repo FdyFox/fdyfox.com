@@ -69,10 +69,7 @@ Content = '''<pre class="home-ascii">  __     _        __
 |_|  \__,_|\__, |_|  \___/_/\_\
            |___/</pre>
 
-Notizen, Gedanken und Kram.
-
-In der **[Bastelstube](/bastelstube/)** gibt es Anleitungen, Lösungen und Basteleien rund um Technik.
-Persönliches, also Gedanken und was mich sonst so beschäftigt, steht im **[Logbuch](/logbuch/)**.'''
+Notizen, Gedanken und Kram.'''
 
 # Slash-Pages für /.well-known/slashpages und die Übersicht /slashes; category nach slashpages.net,
 # group ist die Überschrift auf /slashes, die Beschreibung kommt aus summary bzw. description der Seite

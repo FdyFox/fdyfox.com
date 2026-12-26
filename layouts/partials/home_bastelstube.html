@@ -1,0 +1,32 @@
+{{- /* Startseite: Anleitungen aus der Bastelstube als Karussell, darunter folgt das Logbuch.
+       Wischen und Scrollen geht ohne JavaScript, karussell.js ergänzt nur die Pfeile. */}}
+{{- with site.GetPage "/bastelstube" }}
+<section class="home-section">
+  <div class="karussell-kopf">
+    <div>
+      <h2><a href="{{ .RelPermalink }}">~/Bastelstube</a></h2>
+      <p>Anleitungen, Lösungen und Basteleien rund um Technik.</p>
+    </div>
+    <div class="karussell-pfeile" hidden>
+      <button type="button" data-richtung="-1" aria-label="Vorherige Anleitungen"><svg class="pager-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button type="button" data-richtung="1" aria-label="Weitere Anleitungen"><svg class="pager-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="karussell">
+    {{- range .RegularPages.ByDate.Reverse }}
+    <a class="card card-link" href="{{ .RelPermalink }}">
+      <strong class="home-card-title">{{ .Title }}</strong>
+      <span class="home-card-text">{{ (partial "einstieg.html" .).text }}</span>
+      <time class="home-card-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2. January 2006" }}</time>
+    </a>
+    {{- end }}
+  </div>
+  <div class="home-logbuch">
+    <h2><a href="{{ "logbuch/" | relURL }}">~/Logbuch</a></h2>
+    <p>Persönliches und was mich sonst so beschäftigt.</p>
+  </div>
+</section>
+{{- with resources.Get "js/karussell.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{- end }}
+{{- end }}

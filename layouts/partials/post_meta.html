@@ -1,7 +1,8 @@
 {{- $meta := slice }}
 
-{{- /* Bereich (Logbuch/Bastelstube) im Prompt-Stil voranstellen */}}
-{{- if in site.Params.mainSections .Section -}}
+{{- /* Bereich (Logbuch/Bastelstube) im Prompt-Stil voranstellen,
+       außer auf der Startseite: Dort steht der Bereich schon als Überschrift über der Liste */}}
+{{- if and (in site.Params.mainSections .Section) (not page.IsHome) -}}
     {{- $meta = $meta | append (printf "<span class='entry-section'>~/%s</span>" .Section) }}
 {{- end }}
 
