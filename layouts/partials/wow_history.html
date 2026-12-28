@@ -1,0 +1,49 @@
+<h2 id="fortschritt">Fortschritt</h2>
+<section class="wow-panel wow-history" data-history="{{ . | jsonify }}">
+  <label hidden>Verlauf von
+    <select>
+      <option>Level</option>
+      <option>Abgeschlossene Quests</option>
+    </select>
+  </label>
+  {{- $first := index . 0 }}
+  {{- $last := index (last 1 .) 0 }}
+  <div class="history-range">Level {{ $first.level }} → {{ $last.level }} · {{ $first.quests }} → {{ $last.quests }} Quests</div>
+  <svg viewBox="0 0 600 154" aria-hidden="true"></svg>
+  <div class="history-dates"></div>
+  <div class="history-selected" aria-live="polite"></div>
+  <details hidden>
+    <summary>Einzelwerte nach Abrufdatum</summary>
+    <ol></ol>
+  </details>
+</section>
+{{- with resources.Get "js/wow-history.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}"></script>
+{{- end }}
+{{- /* Bei Lücken ist nur der erste beobachtete Stand bekannt. */ -}}
+{{- $level := div (int $first.level) 10 }}
+{{- $quests := div (int $first.quests) 100 }}
+{{- $milestones := slice }}
+{{- range . }}
+  {{- $nextLevel := div (int .level) 10 }}
+  {{- $nextQuests := div (int .quests) 100 }}
+  {{- $labels := slice }}
+  {{- if gt $nextLevel $level }}
+    {{- $labels = $labels | append (printf "Level %d" (mul $nextLevel 10)) }}
+    {{- $level = $nextLevel }}
+  {{- end }}
+  {{- if gt $nextQuests $quests }}
+    {{- $labels = $labels | append (printf "%d Quests" (mul $nextQuests 100)) }}
+    {{- $quests = $nextQuests }}
+  {{- end }}
+  {{- if $labels }}
+    {{- $milestones = $milestones | append (printf "%s · %s" (time.Format "02.01.2006" .date) (delimit $labels " und ")) }}
+  {{- end }}
+{{- end }}
+{{- with $milestones }}
+<details class="wow-milestones">
+  <summary>Meilensteine</summary>
+  <small>Erster Abruf mit mindestens diesem Stand</small>
+  <ul>{{ range collections.Reverse . }}<li>{{ . }}</li>{{ end }}</ul>
+</details>
+{{- end }}

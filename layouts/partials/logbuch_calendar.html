@@ -1,0 +1,30 @@
+{{- range .RegularPages.GroupByDate "2006" }}
+  {{- $year := .Key }}
+  {{- $entries := newScratch }}
+  {{- range .Pages }}
+    {{- $entries.Set (.Date.Format "2006-01-02") . }}
+  {{- end }}
+  <details class="journal-year">
+    <summary>Kalender {{ $year }} · {{ len .Pages }} {{ if eq (len .Pages) 1 }}Eintrag{{ else }}Einträge{{ end }}</summary>
+    <div class="journal-months">
+      {{- range seq 12 }}
+        {{- $start := time.AsTime (printf "%s-%02d-01" $year .) }}
+        <div>
+          <strong>{{ $start | time.Format "January" }}</strong>
+          <div class="journal-days">
+            {{- range slice "Mo" "Di" "Mi" "Do" "Fr" "Sa" "So" }}<small>{{ . }}</small>{{ end }}
+            {{- range seq (mod (add (int $start.Weekday) 6) 7) }}<span></span>{{ end }}
+            {{- range seq ($start.AddDate 0 1 -1).Day }}
+              {{- $date := $start.AddDate 0 0 (sub . 1) }}
+              {{- with $entries.Get ($date.Format "2006-01-02") }}
+                {{- $label := printf "%s · %d Wörter" ($date.Format "02.01.2006") .WordCount }}
+                <a class="{{ if ge .WordCount 400 }}long{{ else if ge .WordCount 200 }}medium{{ end }}" href="{{ .RelPermalink }}" title="{{ $label }}" aria-label="{{ $label }}">{{ $date.Day }}</a>
+              {{- else }}<span>{{ . }}</span>{{ end }}
+            {{- end }}
+          </div>
+        </div>
+      {{- end }}
+    </div>
+    <div class="journal-key">Wörter pro Beitrag <i></i> unter 200 <i class="medium"></i> ab 200 <i class="long"></i> ab 400</div>
+  </details>
+{{- end }}

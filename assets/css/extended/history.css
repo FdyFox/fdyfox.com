@@ -1,0 +1,56 @@
+.journal-year {
+  margin-bottom: var(--gap);
+  padding: 14px;
+  background: var(--entry);
+  border-radius: var(--radius);
+}
+.journal-year summary { cursor: pointer; font-weight: bold; }
+.journal-months {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 16px;
+  margin: 14px 0;
+  text-align: center;
+  font-size: .9rem;
+}
+.journal-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  font-size: .8rem;
+  line-height: 24px;
+  color: var(--secondary);
+}
+.journal-days a, .journal-key i {
+  background: #badbf8;
+  color: #172541;
+  border-radius: 4px;
+  font-weight: bold;
+}
+.journal-year .medium { background: #76b2ed; }
+.journal-year .long { background: #3453aa; color: white; }
+.journal-days a:is(:hover, :focus-visible) { outline: 2px solid var(--primary); }
+.journal-key { text-align: center; font-size: .8rem; }
+.journal-key i { display: inline-block; width: 12px; height: 12px; margin-left: 8px; }
+
+.wow-history select {
+  max-width: 100%;
+  color: var(--wow-text);
+  background: var(--wow-panel-2);
+  border: 1px solid var(--wow-edge);
+  border-radius: 4px;
+  padding: .4rem;
+  font: inherit;
+}
+.wow-history .history-range { margin-top: .6rem; color: var(--wow-gold); font-weight: bold; }
+.wow-history svg { display: none; width: 100%; cursor: pointer; background: repeating-linear-gradient(0deg, #ffffff14 0 1px, transparent 1px 25%); }
+.wow-history polyline { fill: none; stroke: var(--wow-gold); stroke-width: 3; }
+.wow-history circle { fill: var(--wow-panel); stroke: var(--wow-gold); stroke-width: 3; }
+.wow-history circle:is(:hover, .active) { fill: var(--wow-gold); }
+.history-dates { display: flex; justify-content: space-between; font-size: .85rem; }
+.history-selected { text-align: center; font-weight: bold; }
+.wow-history details { margin-top: .8rem; font-size: .9rem; }
+.wow-history summary { cursor: pointer; }
+.wow-history ol { max-height: 14rem; overflow: auto; font-variant-numeric: tabular-nums; }
+.wow-milestones { margin-top: .75rem; font-size: .95rem; }
+.wow-milestones summary { cursor: pointer; font-weight: bold; }

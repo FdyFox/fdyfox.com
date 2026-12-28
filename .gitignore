@@ -9,3 +9,6 @@ __pycache__/
 data/changelog.json
 # Telegram-Notizen zu schon committeten Logbuch-Einträgen (scripts/telegram-sync.py)
 .telegram-nachtraege/
+
+# Lokaler Cache der Blizzard-Item-API
+.wow-items-*.json

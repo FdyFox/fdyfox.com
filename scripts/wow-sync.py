@@ -18,17 +18,20 @@ import os
 import shutil
 import struct
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 import zlib
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 LOCAL = ZoneInfo("Europe/Berlin")
+DAY_START = 6  # Uhrzeit, ab der ein Abruf zum neuen Tag zählt
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "wow"
+HISTORY_DIR = ROOT / "data" / "wowhistory"
 IMAGE_ROOT = ROOT / "assets" / "wow"
 IMAGES = {"avatar": "avatar.jpg", "main-raw": "main.png"}
 
@@ -127,7 +130,77 @@ def token(region):
     return res["access_token"]
 
 
-def sync(slug, region, headers):
+def record_day(history, data):
+    """Pro Spieltag (Berliner Zeit) zählt der letzte Abruf, vor 6 Uhr gehört er zum Vortag."""
+    updated = datetime.fromisoformat(data["updated"]).astimezone(LOCAL)
+    day = updated.date() - timedelta(days=updated.hour < DAY_START)
+    history[day.isoformat()] = {
+        "level": data["character"]["level"],
+        "quests": data.get("quests_completed"),
+        "skills": {p["name"]: p["skill"] for group in data.get("professions", {}).values()
+                   for p in group},
+        "rep": {r["name"]: [r["tier"], r["value"], r["max"], r["standing"]]
+                for r in data.get("reputations", [])},
+    }
+
+
+def save_history(path, history):
+    # Eine Zeile pro Tag für übersichtliche Diffs.
+    rows = (json.dumps({"date": day, **history[day]}, ensure_ascii=False)
+            for day in sorted(history))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("[\n" + ",\n".join(rows) + "\n]\n")
+
+
+class ItemLevels:
+    """Nur erfolgreiche statische Abfragen dauerhaft pro Region speichern."""
+
+    def __init__(self, region, headers):
+        self.region = region
+        self.headers = headers
+        self.path = ROOT / f".wow-items-{region}.json"
+        self.cache = json.loads(self.path.read_text()) if self.path.exists() else {}
+        self.missing = set()
+
+    def lookup(self, item_id):
+        key = str(item_id)
+        if key in self.cache:
+            return self.cache[key]
+        if key in self.missing:
+            return 0
+        for version in ("forever", "classic1x"):
+            url = (f"https://{self.region}.api.blizzard.com/data/wow/item/{item_id}"
+                   f"?namespace=static-{version}-{self.region}&locale=de_DE")
+            try:
+                level = get(url, headers=self.headers).get("level")
+            except urllib.error.HTTPError as error:
+                if error.code == 404:
+                    continue
+                raise
+            if level and level > 0:
+                self.cache[key] = level
+                return level
+        self.missing.add(key)
+        print(f"Keine Gegenstandsstufe für Item {item_id}", file=sys.stderr)
+        return 0
+
+    def fill(self, data):
+        for item in data["equipment"]:
+            if not item["level"]:
+                item["level"] = self.lookup(item["id"])
+        levels = [i["level"] for i in data["equipment"]
+                  if i["slot"] not in ("Hemd", "Wappenrock")]
+        character = data["character"]
+        character.pop("item_level_average", None)
+        if not character.get("item_level") and levels and all(levels):
+            character["item_level_average"] = round(sum(levels) / len(levels), 1)
+
+    def save(self):
+        if self.cache:
+            self.path.write_text(json.dumps(self.cache, sort_keys=True, indent=2) + "\n")
+
+
+def sync(slug, region, headers, item_levels):
     base = f"https://{region}.api.blizzard.com/profile/wow/character/{slug}"
     query = f"?namespace=profile-forever-{region}&locale=de_DE"
 
@@ -207,7 +280,7 @@ def sync(slug, region, headers):
             {
                 "slot": i["slot"]["name"],
                 "name": i["name"],
-                "level": i.get("level", {}).get("value", 0),
+                "level": (i.get("level") or {}).get("value", 0),
                 "quality": i.get("quality", {}).get("type", "COMMON").lower(),
                 "id": i["item"]["id"],
             }
@@ -230,8 +303,13 @@ def sync(slug, region, headers):
         ),
     }
 
+    item_levels.fill(data)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     data_file.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    path = HISTORY_DIR / data_file.name
+    history = {row["date"]: row for row in json.loads(path.read_text())} if path.exists() else {}
+    record_day(history, data)
+    save_history(path, history)
     c = data["character"]
     print(f"→ {c['name']} {c['surname']}, Level {c['level']} {c['class']}, "
           f"{data['quests_completed']} Quests → {data_file.relative_to(ROOT)}")
@@ -247,18 +325,22 @@ def main():
     slugs = [s.strip().lower() for s in raw.split(",") if s.strip()]
 
     headers = {"Authorization": "Bearer " + token(region)}
+    item_levels = ItemLevels(region, headers)
     failed = []
     for slug in slugs:
         try:
-            sync(slug, region, headers)
+            sync(slug, region, headers, item_levels)
         except Exception as e:  # ein kaputter Charakter soll die anderen nicht aufhalten
             print(f"Fehler bei {slug}: {e}", file=sys.stderr)
             failed.append(slug)
+
+    item_levels.save()
 
     # Charaktere, die nicht mehr konfiguriert sind, verschwinden samt Bildern
     for old in DATA_DIR.glob("*.json"):
         if old.stem not in slugs:
             old.unlink()
+            (HISTORY_DIR / old.name).unlink(missing_ok=True)
             shutil.rmtree(IMAGE_ROOT / old.stem, ignore_errors=True)
             print(f"✗ {old.stem} entfernt (nicht mehr in WOW_CHARACTERS)")
 

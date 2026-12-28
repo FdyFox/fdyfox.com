@@ -41,7 +41,14 @@
 
     <div class="abs-tiles wow-tiles">
       <div class="abs-tile"><span class="abs-tile-value">{{ $c.level }}</span><span class="abs-tile-label">Level von 60</span></div>
-      <div class="abs-tile"><span class="abs-tile-value">{{ $c.item_level }}</span><span class="abs-tile-label">Itemlevel</span></div>
+      <div class="abs-tile">
+        {{- if $c.item_level }}
+        <span class="abs-tile-value">{{ $c.item_level }}</span><span class="abs-tile-label">Itemlevel</span>
+        {{- else }}
+        <span class="abs-tile-value">{{ with $c.item_level_average }}{{ lang.FormatNumber 1 . }}{{ else }}–{{ end }}</span>
+        <span class="abs-tile-label">Ø Itemlevel</span>
+        {{- end }}
+      </div>
       <div class="abs-tile"><span class="abs-tile-value">{{ $d.quests_completed }}</span><span class="abs-tile-label">Quests erledigt</span></div>
       <div class="abs-tile"><span class="abs-tile-value">{{ $c.achievement_points }}</span><span class="abs-tile-label">Erfolgspunkte</span></div>
     </div>
@@ -70,14 +77,21 @@
       {{- end }}
     </div>
 
+    {{- with index hugo.Data.wowhistory $d.slug }}
+      {{ partial "wow_history.html" . }}
+    {{- end }}
+
     {{- with $d.equipment }}
     <h2 id="ausruestung">Ausrüstung</h2>
+    {{- if $c.item_level_average }}
+    <small>Ø Itemlevel aus den angelegten Gegenständen ohne Hemd und Wappenrock. Blizzard liefert für diesen Charakter keinen Gesamtwert.</small>
+    {{- end }}
     <div class="wow-table-scroll wow-panel">
       <table class="wow-equipment">
         <thead><tr><th>Platz</th><th>Gegenstand</th><th>iLvl</th></tr></thead>
         <tbody>
           {{- range . }}
-          <tr><td>{{ .slot }}</td><td class="wow-q-{{ .quality }}">{{ .name }}</td><td>{{ .level }}</td></tr>
+          <tr><td>{{ .slot }}</td><td class="wow-q-{{ .quality }}">{{ .name }}</td><td>{{ .level | default "–" }}</td></tr>
           {{- end }}
         </tbody>
       </table>

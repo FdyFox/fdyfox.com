@@ -47,6 +47,9 @@
 {{- end }}
 
 {{- $paginator := .Paginate $pages }}
+{{- if and .IsSection (eq .Section "logbuch") (eq $paginator.PageNumber 1) }}
+  {{ partial "logbuch_calendar.html" . }}
+{{- end }}
 
 {{- if and .IsHome site.Params.homeInfoParams (eq $paginator.PageNumber 1) }}
 {{- partial "home_info.html" . }}
