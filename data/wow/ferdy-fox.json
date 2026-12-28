@@ -1,7 +1,7 @@
 {
   "slug": "ferdy-fox",
   "created": "2026-11-21T23:55:49+01:00",
-  "updated": "2026-12-26T22:48:38+01:00",
+  "updated": "2026-12-28T00:13:01+01:00",
   "last_login": "2026-12-21T13:44:42+01:00",
   "character": {
     "name": "Ferdy",
@@ -15,7 +15,8 @@
     "guild": "",
     "ruleset": "Normal",
     "item_level": 0,
-    "achievement_points": 0
+    "achievement_points": 0,
+    "item_level_average": 43.9
   },
   "images": {
     "main": "wow/ferdy-fox/main.png",
@@ -68,119 +69,119 @@
     {
       "slot": "Kopf",
       "name": "Dämmergewirkter Turban der Eule",
-      "level": 0,
+      "level": 51,
       "quality": "uncommon",
       "id": 10061
     },
     {
       "slot": "Hals",
       "name": "Nachbildung einer Mondsichelhalskette",
-      "level": 0,
+      "level": 26,
       "quality": "uncommon",
       "id": 281290
     },
     {
       "slot": "Schultern",
       "name": "Lunarmantel des Zauberers",
-      "level": 0,
+      "level": 44,
       "quality": "uncommon",
       "id": 14247
     },
     {
       "slot": "Hemd",
       "name": "Hemd des Lehrlings von Thendal",
-      "level": 0,
+      "level": 1,
       "quality": "common",
       "id": 271655
     },
     {
       "slot": "Brust",
       "name": "Angesengte Stoffrobe",
-      "level": 0,
+      "level": 50,
       "quality": "uncommon",
       "id": 270113
     },
     {
       "slot": "Taille",
       "name": "Königliche Schärpe des Adlers",
-      "level": 0,
+      "level": 44,
       "quality": "uncommon",
       "id": 9906
     },
     {
       "slot": "Beine",
       "name": "Königliche Gamaschen des Adlers",
-      "level": 0,
+      "level": 44,
       "quality": "uncommon",
       "id": 7469
     },
     {
       "slot": "Füße",
       "name": "Südmeermojostiefel",
-      "level": 0,
+      "level": 45,
       "quality": "uncommon",
       "id": 20641
     },
     {
       "slot": "Handgelenke",
       "name": "Shizzles Mündungswischlappen",
-      "level": 0,
+      "level": 55,
       "quality": "uncommon",
       "id": 11917
     },
     {
       "slot": "Hände",
       "name": "Immerwarme Handlappen",
-      "level": 0,
+      "level": 48,
       "quality": "uncommon",
       "id": 19123
     },
     {
       "slot": "Ring 1",
       "name": "Ring der unglückseligen Geister",
-      "level": 0,
+      "level": 35,
       "quality": "uncommon",
       "id": 2043
     },
     {
       "slot": "Ring 2",
       "name": "Gedenkring von Ironforge",
-      "level": 0,
+      "level": 31,
       "quality": "uncommon",
       "id": 4535
     },
     {
       "slot": "Schmuckstück 1",
       "name": "Schicke Stoppuhr",
-      "level": 0,
+      "level": 50,
       "quality": "uncommon",
       "id": 2820
     },
     {
       "slot": "Schmuckstück 2",
       "name": "Luffaschwamm",
-      "level": 0,
+      "level": 50,
       "quality": "uncommon",
       "id": 19141
     },
     {
       "slot": "Rücken",
       "name": "Herbeizauberer-Umhang der Eule",
-      "level": 0,
+      "level": 33,
       "quality": "uncommon",
       "id": 9847
     },
     {
       "slot": "Waffenhand",
       "name": "Geisterjägerstab des Adlers",
-      "level": 0,
+      "level": 44,
       "quality": "uncommon",
       "id": 1613
     },
     {
       "slot": "Distanzwaffe",
       "name": "Hexerhand des arkanen Zorns",
-      "level": 0,
+      "level": 53,
       "quality": "uncommon",
       "id": 15280
     }

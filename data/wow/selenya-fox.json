@@ -1,8 +1,8 @@
 {
   "slug": "selenya-fox",
   "created": "2026-12-11T23:54:04+01:00",
-  "updated": "2026-12-26T22:48:41+01:00",
-  "last_login": "2026-12-26T22:23:49+01:00",
+  "updated": "2026-12-28T00:13:04+01:00",
+  "last_login": "2026-12-28T00:04:07+01:00",
   "character": {
     "name": "Selenya",
     "surname": "Fox",
@@ -15,7 +15,8 @@
     "guild": "Orden des Herzens",
     "ruleset": "Normal",
     "item_level": 0,
-    "achievement_points": 0
+    "achievement_points": 0,
+    "item_level_average": 29.6
   },
   "images": {
     "main": "wow/selenya-fox/main.png",
@@ -32,7 +33,7 @@
     "armor": 768
   },
   "power_type": "Mana",
-  "quests_completed": 562,
+  "quests_completed": 573,
   "professions": {
     "primary": [
       {
@@ -42,7 +43,7 @@
       },
       {
         "name": "Kräuterkunde",
-        "skill": 241,
+        "skill": 249,
         "max": 300
       }
     ],
@@ -68,105 +69,105 @@
     {
       "slot": "Kopf",
       "name": "Schildwachenkappe des Ritters",
-      "level": 0,
+      "level": 38,
       "quality": "uncommon",
       "id": 7441
     },
     {
       "slot": "Hals",
       "name": "Waldanhänger des Tigers",
-      "level": 0,
+      "level": 38,
       "quality": "uncommon",
       "id": 12040
     },
     {
       "slot": "Schultern",
       "name": "Schildwachenschultern des Tigers",
-      "level": 0,
+      "level": 38,
       "quality": "uncommon",
       "id": 7445
     },
     {
       "slot": "Hemd",
       "name": "Feines Stoffhemd",
-      "level": 0,
+      "level": 17,
       "quality": "common",
       "id": 859
     },
     {
       "slot": "Brust",
       "name": "Knochenbeschlagenes Leder",
-      "level": 0,
+      "level": 25,
       "quality": "uncommon",
       "id": 3431
     },
     {
       "slot": "Taille",
       "name": "Greifer-Gürtel",
-      "level": 0,
+      "level": 33,
       "quality": "uncommon",
       "id": 9687
     },
     {
       "slot": "Beine",
       "name": "Pelzhose",
-      "level": 0,
+      "level": 29,
       "quality": "uncommon",
       "id": 281295
     },
     {
       "slot": "Füße",
       "name": "Bewegliche Stiefel",
-      "level": 0,
+      "level": 20,
       "quality": "uncommon",
       "id": 4788
     },
     {
       "slot": "Handgelenke",
       "name": "Irrwolfarmschienen",
-      "level": 0,
+      "level": 29,
       "quality": "uncommon",
       "id": 897
     },
     {
       "slot": "Hände",
       "name": "Tigerjäger-Handschuhe",
-      "level": 0,
+      "level": 37,
       "quality": "uncommon",
       "id": 4107
     },
     {
       "slot": "Ring 1",
       "name": "Bleiband der Konzentration",
-      "level": 0,
+      "level": 20,
       "quality": "uncommon",
       "id": 11981
     },
     {
       "slot": "Ring 2",
       "name": "Präriering des Tigers",
-      "level": 0,
+      "level": 25,
       "quality": "uncommon",
       "id": 12007
     },
     {
       "slot": "Rücken",
       "name": "Tigerfellmantel",
-      "level": 0,
+      "level": 34,
       "quality": "rare",
       "id": 13108
     },
     {
       "slot": "Waffenhand",
       "name": "Mavoris' Kriegsstab",
-      "level": 0,
+      "level": 32,
       "quality": "uncommon",
       "id": 270049
     },
     {
       "slot": "Distanzwaffe",
       "name": "Götze der wandelnden Gezeiten",
-      "level": 0,
+      "level": 16,
       "quality": "uncommon",
       "id": 263411
     }
@@ -176,28 +177,28 @@
       "name": "Darnassus",
       "standing": "Respektvoll",
       "tier": 6,
-      "value": 353,
+      "value": 410,
       "max": 21000
     },
     {
       "name": "Stormwind",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 6436,
+      "value": 6511,
       "max": 12000
     },
     {
       "name": "Ironforge",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2610,
+      "value": 2666,
       "max": 12000
     },
     {
       "name": "Gnomeregangnome",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 147,
+      "value": 203,
       "max": 12000
     },
     {
@@ -247,6 +248,13 @@
       "standing": "Neutral",
       "tier": 3,
       "value": 1087,
+      "max": 3000
+    },
+    {
+      "name": "Bruderschaft des Pferds",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 471,
       "max": 3000
     },
     {

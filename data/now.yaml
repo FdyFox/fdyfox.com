@@ -2,7 +2,7 @@
 # Wird überschrieben statt fortgeschrieben: alte Punkte einfach löschen.
 # Texte dürfen Markdown enthalten. widget: wow oder hoerbuecher bindet die Live-Daten ein.
 
-stand: November 2026
+stand: Dezember 2026
 
 # TODO: Abschnitt "Privat" ergänzen, wenn gewünscht – nur was öffentlich sein soll
 sections:
@@ -19,6 +19,14 @@ sections:
       text: Was zu Hause alles läuft
       url: /wiki/homelab/zu-home/
 
+  - name: Smarthome
+    items:
+      - "[Home Assistant](https://www.home-assistant.io/) ist gerade meine größte Bastelbaustelle: Zuletzt kamen [Heizung](/logbuch/2026-11-29/#smarthome-schluss-mit-dem-kalten-schlafzimmer), [Schreibtisch](/logbuch/2026-12-16/#smarthome-der-schreibtisch-redet-mit-home-assistant), ein [Taster für Abend und Morgen](/logbuch/2026-12-21/#smarthome-ein-knopf-für-abend-und-morgen) und ein [Dashboard fürs Wohnzimmer](/logbuch/2026-12-23/#home-assistant-ein-dashboard-fürs-wohnzimmer) dazu."
+      - "Mit [Pillbox](https://github.com/FdyFox/pillbox) baue ich etwas Eigenes für Home Assistant, damit wir in der Familie unsere Tabletten im Blick behalten."
+    link:
+      text: Alles zum Smarthome im Logbuch
+      url: /tags/smarthome/
+
   - name: Funk
     items:
       - "[MeshCore](https://meshcore.co.uk/): Mein Node hängt per TCP im LAN und VPN, verteilt über [meshcore-mux](https://github.com/FdyFox/meshcore-mux)."
@@ -26,11 +34,20 @@ sections:
       text: Beitrag zum MeshCore TCP-Node
       url: /bastelstube/meshcore-tcp-node/
 
+  - name: Haus und Garten
+    items:
+      - Der Gartenumbau macht gerade Winterpause, nach einer kleinen [Bagger-Saga](/logbuch/2026-11-08/#garten-der-bagger-geht-zum-arzt) im November.
+      - Drinnen ist gerade [Hannas Zimmer](/logbuch/2026-12-27/#hannas-zimmer-jetzt-mit-gardinen) dran.
+
+  - name: Basteltisch
+    items:
+      - "Klemmbausteine: Zuletzt habe ich [Who-Ville](/logbuch/2026-12-25/#klemmbausteine-who-ville-ist-aufgebaut) aufgebaut."
+      - "3D-Druck: Ich probiere [Bambuddy und PleasePrintit](/logbuch/2026-12-04/#3d-druck-bambuddy-und-pleaseprintit) aus."
+
   - name: Diese Seite
     items:
-      - Seit April 2026 blogge ich wieder, seit November ist die Seite Teil des [UberBlogr-Webrings](https://uberblogr.de/home/fdyfoxcom).
-      - "Neu dazugekommen: diese Seite, eine [/uses-Seite](/uses/) und [/.well-known/slashpages](/.well-known/slashpages)."
-      - "Vorsatz: öfter schreiben. Mal sehen."
+      - Seit April 2026 blogge ich wieder, seit dem 3. November sogar jeden Tag im [Logbuch](/logbuch/).
+      - Die Seite ist Teil des [UberBlogr-Webrings](https://uberblogr.de/home/fdyfoxcom), und das [Kommentarsystem](/bastelstube/kommentare-selbst-gebaut/) ist selbst gebaut.
     link:
       text: Was sich an der Seite geändert hat
       url: /changelog/
@@ -46,3 +63,10 @@ sections:
     link:
       text: Hörbuch-Statistik
       url: /wiki/bibliothek/hoerbuecher/
+
+  - name: Im Fernsehen
+    items:
+      - Die neue [Harry-Potter-Serie](/wiki/serien/harry-potter/), weiter geht es am 04.01.2027.
+    link:
+      text: Alle Serien im Wiki
+      url: /wiki/serien/
