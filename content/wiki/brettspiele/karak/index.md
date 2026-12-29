@@ -27,10 +27,10 @@ spiel:
   jahr: 2017
   bgg: 241477                 # BoardGameGeek-ID aus der URL
 # Partien, neueste egal wo – wird nach Datum sortiert
-partien: []
-#  - datum: 2026-11-15
-#    spieler: 4
-#    gewonnen: false
+partien:
+  - datum: 2026-12-28
+    spieler: 5
+    gewonnen: false
 #    notiz: ""
 # Weitere Bilder: in den Unterordner bilder/ legen und im Text einbinden mit
 #   {{< galerie muster="bilder/*" />}}
