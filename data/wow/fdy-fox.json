@@ -1,8 +1,8 @@
 {
   "slug": "fdy-fox",
   "created": "2026-11-12T22:00:00+01:00",
-  "updated": "2026-12-28T00:12:58+01:00",
-  "last_login": "2026-11-18T19:36:13+01:00",
+  "updated": "2026-12-29T01:10:08+01:00",
+  "last_login": "2026-12-28T22:49:34+01:00",
   "character": {
     "name": "Fdy",
     "surname": "Fox",
@@ -12,17 +12,18 @@
     "spec": "Verstärkung",
     "gender": "Weiblich",
     "faction": "Horde",
-    "guild": "NUMBED",
+    "guild": "",
     "ruleset": "Normal",
-    "item_level": 19,
-    "achievement_points": 0
+    "item_level": 0,
+    "achievement_points": 0,
+    "item_level_average": 22.5
   },
   "images": {
     "main": "wow/fdy-fox/main.png",
     "avatar": "wow/fdy-fox/avatar.jpg"
   },
   "stats": {
-    "health": 714,
+    "health": 904,
     "power": 1116,
     "strength": 81,
     "agility": 46,
