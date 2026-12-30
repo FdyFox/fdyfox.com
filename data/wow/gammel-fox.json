@@ -1,0 +1,165 @@
+{
+  "slug": "gammel-fox",
+  "created": "2026-12-29T18:06:38+01:00",
+  "updated": "2026-12-30T01:28:13+01:00",
+  "last_login": "2026-12-30T01:24:41+01:00",
+  "character": {
+    "name": "Gammel",
+    "surname": "Fox",
+    "level": 17,
+    "race": "Untoter",
+    "class": "Hexenmeister",
+    "spec": "Gebrechen",
+    "gender": "Männlich",
+    "faction": "Horde",
+    "guild": "",
+    "ruleset": "Normal",
+    "item_level": 0,
+    "achievement_points": 0,
+    "item_level_average": 16.9
+  },
+  "images": {
+    "main": "wow/gammel-fox/main.png",
+    "avatar": "wow/gammel-fox/avatar.jpg"
+  },
+  "stats": {
+    "health": 568,
+    "power": 778,
+    "strength": 26,
+    "agility": 24,
+    "intellect": 50,
+    "stamina": 45,
+    "spirit": 46,
+    "armor": 184
+  },
+  "power_type": "Mana",
+  "quests_completed": 113,
+  "professions": {
+    "primary": [
+      {
+        "name": "Kürschnerei",
+        "skill": 7,
+        "max": 75
+      },
+      {
+        "name": "Kräuterkunde",
+        "skill": 11,
+        "max": 75
+      }
+    ],
+    "secondary": [
+      {
+        "name": "Kochkunst",
+        "skill": 1,
+        "max": 75
+      },
+      {
+        "name": "Erste Hilfe",
+        "skill": 62,
+        "max": 150
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "slot": "Brust",
+      "name": "Einfache Robe des Naturschutzes",
+      "level": 15,
+      "quality": "uncommon",
+      "id": 9748
+    },
+    {
+      "slot": "Taille",
+      "name": "Ureinwohnerschärpe des Adlers",
+      "level": 15,
+      "quality": "uncommon",
+      "id": 14113
+    },
+    {
+      "slot": "Beine",
+      "name": "Garstige Beinkleider",
+      "level": 18,
+      "quality": "uncommon",
+      "id": 15449
+    },
+    {
+      "slot": "Füße",
+      "name": "Barbarische Stoffstiefel",
+      "level": 15,
+      "quality": "uncommon",
+      "id": 3307
+    },
+    {
+      "slot": "Handgelenke",
+      "name": "Federleichte Armschienen",
+      "level": 18,
+      "quality": "uncommon",
+      "id": 15452
+    },
+    {
+      "slot": "Hände",
+      "name": "Brauer-Handschuhe",
+      "level": 15,
+      "quality": "uncommon",
+      "id": 10637
+    },
+    {
+      "slot": "Rücken",
+      "name": "Weidencape des Arkanschutzes",
+      "level": 15,
+      "quality": "uncommon",
+      "id": 6542
+    },
+    {
+      "slot": "Waffenhand",
+      "name": "Kris von Orgrimmar",
+      "level": 18,
+      "quality": "rare",
+      "id": 15443
+    },
+    {
+      "slot": "Distanzwaffe",
+      "name": "Großer Magiezauberstab",
+      "level": 23,
+      "quality": "uncommon",
+      "id": 11288
+    }
+  ],
+  "reputations": [
+    {
+      "name": "Undercity",
+      "standing": "Wohlwollend",
+      "tier": 5,
+      "value": 1137,
+      "max": 12000
+    },
+    {
+      "name": "Orgrimmar",
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 122,
+      "max": 6000
+    },
+    {
+      "name": "Darkspear",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 2822,
+      "max": 3000
+    },
+    {
+      "name": "Thunder Bluff",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 1360,
+      "max": 3000
+    },
+    {
+      "name": "Argentumdämmerung",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 650,
+      "max": 3000
+    }
+  ]
+}

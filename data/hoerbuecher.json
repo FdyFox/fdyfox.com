@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "totals": {
     "books": 130,
     "finished": 72,
@@ -1902,12 +1902,16 @@
             "l": 0
           },
           {
-            "t": "Di 29.12.2026 · nichts gehört",
+            "t": "Di 29.12.2026 · 4 min",
+            "l": 1
+          },
+          {
+            "t": "Mi 30.12.2026 · nichts gehört",
             "l": 0
           }
         ]
       }
     ],
-    "active_days": 227
+    "active_days": 228
   }
 }
