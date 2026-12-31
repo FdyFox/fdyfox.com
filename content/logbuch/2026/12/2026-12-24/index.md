@@ -36,3 +36,5 @@ Meine Druidin [Selenya Fox](/wiki/spiele/wow-forever/selenya-fox/) hat 15 weiter
 Bei den Berufen ging es in kleinen Schritten voran: Kürschnerei ist von 239 auf 243 geklettert, Kräuterkunde von 232 auf 238.
 
 Dafür mögen mich die Gnome jetzt ein bisschen mehr: Bei den Gnomeregangnomen ist Selenya von "Freundlich" auf "Wohlwollend" aufgestiegen. Und mit den Kirin Tor ist eine neue Fraktion dazugekommen, dort steht sie noch auf "Neutral".
+
+{{< event schnee >}}
