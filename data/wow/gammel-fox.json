@@ -1,12 +1,12 @@
 {
   "slug": "gammel-fox",
   "created": "2026-12-29T18:06:38+01:00",
-  "updated": "2026-12-31T01:44:20+01:00",
-  "last_login": "2026-12-31T01:43:06+01:00",
+  "updated": "2027-01-01T00:39:24+01:00",
+  "last_login": "2026-12-31T18:42:31+01:00",
   "character": {
     "name": "Gammel",
     "surname": "Fox",
-    "level": 23,
+    "level": 25,
     "race": "Untoter",
     "class": "Hexenmeister",
     "spec": "Gebrechen",
@@ -22,27 +22,27 @@
     "avatar": "wow/gammel-fox/avatar.jpg"
   },
   "stats": {
-    "health": 819,
-    "power": 1072,
-    "strength": 26,
-    "agility": 30,
-    "intellect": 60,
-    "stamina": 57,
-    "spirit": 65,
-    "armor": 253
+    "health": 914,
+    "power": 1178,
+    "strength": 27,
+    "agility": 31,
+    "intellect": 64,
+    "stamina": 61,
+    "spirit": 71,
+    "armor": 283
   },
   "power_type": "Mana",
-  "quests_completed": 182,
+  "quests_completed": 201,
   "professions": {
     "primary": [
       {
         "name": "Kürschnerei",
-        "skill": 142,
+        "skill": 160,
         "max": 225
       },
       {
         "name": "Kräuterkunde",
-        "skill": 55,
+        "skill": 68,
         "max": 75
       }
     ],
@@ -61,11 +61,18 @@
   },
   "equipment": [
     {
+      "slot": "Kopf",
+      "name": "Stirnband aus Taurajo",
+      "level": 23,
+      "quality": "common",
+      "id": 279391
+    },
+    {
       "slot": "Schultern",
-      "name": "Talbar-Mantel",
+      "name": "Grünzwirnmantel des Adlers",
       "level": 26,
       "quality": "uncommon",
-      "id": 10657
+      "id": 10287
     },
     {
       "slot": "Brust",
@@ -138,6 +145,13 @@
       "id": 276888
     },
     {
+      "slot": "Schildhand",
+      "name": "Immerscheinlaterne",
+      "level": 25,
+      "quality": "uncommon",
+      "id": 5323
+    },
+    {
       "slot": "Distanzwaffe",
       "name": "Großer Magiezauberstab",
       "level": 23,
@@ -150,63 +164,63 @@
       "name": "Undercity",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2770,
+      "value": 2963,
       "max": 12000
     },
     {
       "name": "Orgrimmar",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 2681,
+      "value": 3043,
       "max": 6000
     },
     {
       "name": "Darkspear",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 667,
+      "value": 861,
       "max": 6000
     },
     {
       "name": "Thunder Bluff",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 2688,
-      "max": 3000
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 295,
+      "max": 6000
     },
     {
       "name": "Ratchet",
       "standing": "Neutral",
       "tier": 3,
-      "value": 2434,
+      "value": 2809,
       "max": 3000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1467,
+      "value": 1654,
       "max": 3000
     },
     {
       "name": "Booty Bay",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1467,
+      "value": 1654,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1467,
+      "value": 1654,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1467,
+      "value": 1654,
       "max": 3000
     },
     {
