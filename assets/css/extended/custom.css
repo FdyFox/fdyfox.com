@@ -2115,3 +2115,70 @@ code {
   .whamt-hero { grid-template-columns: 1fr; }
   .whamt-tape { max-width: 13rem; }
 }
+
+/* Animationen zu Anlässen (layouts/shortcodes/event.html) */
+.event {
+  position: relative;
+  margin: 1.5rem 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #0b1026;
+}
+
+.event canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.event-pause {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, .5);
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.event-pause[hidden] {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .event canvas {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* Über die ganze Seite, z. B. Schnee: nur der Knopf nimmt Klicks an */
+.event-seite {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  margin: 0;
+  border-radius: 0;
+  background: none;
+  pointer-events: none;
+}
+
+.event-seite canvas {
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.event-seite .event-pause {
+  top: auto;
+  right: auto;
+  bottom: 16px;
+  left: 16px;
+  pointer-events: auto;
+}
+
+@media print {
+  .event-seite {
+    display: none;
+  }
+}

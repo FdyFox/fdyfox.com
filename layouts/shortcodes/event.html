@@ -1,0 +1,47 @@
+{{- /*
+  Animation zu einem Anlass (Silvester, Winter, …).
+
+    {{< event feuerwerk >}}
+    {{< event name="feuerwerk" jahr="2027" >}}
+    {{< event name="feuerwerk" text="Prost!" >}}
+    {{< event schnee >}}
+
+  Der Name ist eine Datei in assets/js/event/. Geladen wird nur die Animation,
+  die auf der Seite auch vorkommt. Neue Animation: Datei dort anlegen, wie sie
+  aufgebaut ist, steht in assets/js/event/rahmen.js.
+
+  Normal erscheint die Animation als Kasten an der Stelle des Shortcodes. Die
+  Namen in $ganzeSeite legen sich stattdessen über die ganze Seite, wo der
+  Shortcode steht, ist dann egal.
+
+  jahr und text sind für alle Animationen gleich, was sie daraus machen, ist
+  ihre Sache. Ohne Angabe ist jahr das Jahr nach dem Beitragsdatum.
+*/ -}}
+{{- $ganzeSeite := slice "schnee" }}
+{{- $name := "" }}
+{{- $text := "" }}
+{{- $jahr := add .Page.Date.Year 1 }}
+{{- if .IsNamedParams }}
+  {{- $name = .Get "name" }}
+  {{- $text = .Get "text" }}
+  {{- $jahr = or (.Get "jahr") $jahr }}
+{{- else }}
+  {{- $name = .Get 0 }}
+{{- end }}
+{{- $js := "" }}
+{{- if and $name (ne $name "rahmen") }}
+  {{- $js = resources.Get (printf "js/event/%s.js" $name) }}
+{{- end }}
+{{- if not $js }}
+  {{- errorf "event: Animation %q gibt es nicht in assets/js/event/ (%s)" (string $name) .Position }}
+{{- else }}
+{{- $seite := in $ganzeSeite $name }}
+<div class="event{{ if $seite }} event-seite{{ end }}" data-event="{{ $name }}" data-jahr="{{ $jahr }}"{{ with $text }} data-text="{{ . }}"{{ end }}>
+  <canvas {{ if $seite }}aria-hidden="true"{{ else }}role="img"{{ end }}></canvas>
+  {{- /* Beschriftung setzt rahmen.js, sonst stünde sie im RSS-Feed */}}
+  <button type="button" class="event-pause" hidden></button>
+</div>
+{{- with $js | js.Build (dict "minify" true) | fingerprint }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{- end }}
+{{- end }}
