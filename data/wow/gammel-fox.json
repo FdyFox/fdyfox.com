@@ -1,12 +1,12 @@
 {
   "slug": "gammel-fox",
   "created": "2026-12-29T18:06:38+01:00",
-  "updated": "2026-12-30T01:28:13+01:00",
-  "last_login": "2026-12-30T01:24:41+01:00",
+  "updated": "2026-12-31T01:44:20+01:00",
+  "last_login": "2026-12-31T01:43:06+01:00",
   "character": {
     "name": "Gammel",
     "surname": "Fox",
-    "level": 17,
+    "level": 23,
     "race": "Untoter",
     "class": "Hexenmeister",
     "spec": "Gebrechen",
@@ -15,35 +15,34 @@
     "guild": "",
     "ruleset": "Normal",
     "item_level": 0,
-    "achievement_points": 0,
-    "item_level_average": 16.9
+    "achievement_points": 0
   },
   "images": {
     "main": "wow/gammel-fox/main.png",
     "avatar": "wow/gammel-fox/avatar.jpg"
   },
   "stats": {
-    "health": 568,
-    "power": 778,
+    "health": 819,
+    "power": 1072,
     "strength": 26,
-    "agility": 24,
-    "intellect": 50,
-    "stamina": 45,
-    "spirit": 46,
-    "armor": 184
+    "agility": 30,
+    "intellect": 60,
+    "stamina": 57,
+    "spirit": 65,
+    "armor": 253
   },
   "power_type": "Mana",
-  "quests_completed": 113,
+  "quests_completed": 182,
   "professions": {
     "primary": [
       {
         "name": "Kürschnerei",
-        "skill": 7,
-        "max": 75
+        "skill": 142,
+        "max": 225
       },
       {
         "name": "Kräuterkunde",
-        "skill": 11,
+        "skill": 55,
         "max": 75
       }
     ],
@@ -55,18 +54,25 @@
       },
       {
         "name": "Erste Hilfe",
-        "skill": 62,
+        "skill": 77,
         "max": 150
       }
     ]
   },
   "equipment": [
     {
-      "slot": "Brust",
-      "name": "Einfache Robe des Naturschutzes",
-      "level": 15,
+      "slot": "Schultern",
+      "name": "Talbar-Mantel",
+      "level": 26,
       "quality": "uncommon",
-      "id": 9748
+      "id": 10657
+    },
+    {
+      "slot": "Brust",
+      "name": "Monstrositätenhautreste",
+      "level": 0,
+      "quality": "rare",
+      "id": 271206
     },
     {
       "slot": "Taille",
@@ -84,38 +90,52 @@
     },
     {
       "slot": "Füße",
-      "name": "Barbarische Stoffstiefel",
-      "level": 15,
+      "name": "Grünzwirnsandalen des Adlers",
+      "level": 23,
       "quality": "uncommon",
-      "id": 3307
+      "id": 9767
     },
     {
       "slot": "Handgelenke",
-      "name": "Federleichte Armschienen",
-      "level": 18,
+      "name": "Tabithas Manschetten",
+      "level": 24,
       "quality": "uncommon",
-      "id": 15452
+      "id": 251486
     },
     {
       "slot": "Hände",
-      "name": "Brauer-Handschuhe",
-      "level": 15,
+      "name": "Seuchenhandschuhe",
+      "level": 0,
       "quality": "uncommon",
-      "id": 10637
+      "id": 279877
+    },
+    {
+      "slot": "Ring 1",
+      "name": "Siegelring des getöteten Barons",
+      "level": 0,
+      "quality": "uncommon",
+      "id": 279867
+    },
+    {
+      "slot": "Ring 2",
+      "name": "Kopfgeldjägerring",
+      "level": 20,
+      "quality": "uncommon",
+      "id": 5351
     },
     {
       "slot": "Rücken",
-      "name": "Weidencape des Arkanschutzes",
-      "level": 15,
+      "name": "Säurefester Umhang",
+      "level": 18,
       "quality": "uncommon",
-      "id": 6542
+      "id": 3582
     },
     {
       "slot": "Waffenhand",
-      "name": "Kris von Orgrimmar",
-      "level": 18,
-      "quality": "rare",
-      "id": 15443
+      "name": "Stacheleberzahnstocher",
+      "level": 24,
+      "quality": "uncommon",
+      "id": 276888
     },
     {
       "slot": "Distanzwaffe",
@@ -130,28 +150,63 @@
       "name": "Undercity",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 1137,
+      "value": 2770,
       "max": 12000
     },
     {
       "name": "Orgrimmar",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 122,
+      "value": 2681,
       "max": 6000
     },
     {
       "name": "Darkspear",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 2822,
-      "max": 3000
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 667,
+      "max": 6000
     },
     {
       "name": "Thunder Bluff",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1360,
+      "value": 2688,
+      "max": 3000
+    },
+    {
+      "name": "Ratchet",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 2434,
+      "max": 3000
+    },
+    {
+      "name": "Everlook",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 1467,
+      "max": 3000
+    },
+    {
+      "name": "Booty Bay",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 1467,
+      "max": 3000
+    },
+    {
+      "name": "Gadgetzan",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 1467,
+      "max": 3000
+    },
+    {
+      "name": "Powderfuse",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 1467,
       "max": 3000
     },
     {
