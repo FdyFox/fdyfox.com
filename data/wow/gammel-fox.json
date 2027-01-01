@@ -1,12 +1,12 @@
 {
   "slug": "gammel-fox",
   "created": "2026-12-29T18:06:38+01:00",
-  "updated": "2027-01-01T00:39:24+01:00",
-  "last_login": "2026-12-31T18:42:31+01:00",
+  "updated": "2027-01-02T00:41:06+01:00",
+  "last_login": "2027-01-02T00:40:26+01:00",
   "character": {
     "name": "Gammel",
     "surname": "Fox",
-    "level": 25,
+    "level": 27,
     "race": "Untoter",
     "class": "Hexenmeister",
     "spec": "Gebrechen",
@@ -22,28 +22,28 @@
     "avatar": "wow/gammel-fox/avatar.jpg"
   },
   "stats": {
-    "health": 914,
-    "power": 1178,
-    "strength": 27,
+    "health": 923,
+    "power": 1348,
+    "strength": 28,
     "agility": 31,
-    "intellect": 64,
-    "stamina": 61,
-    "spirit": 71,
-    "armor": 283
+    "intellect": 72,
+    "stamina": 59,
+    "spirit": 73,
+    "armor": 287
   },
   "power_type": "Mana",
-  "quests_completed": 201,
+  "quests_completed": 225,
   "professions": {
     "primary": [
       {
         "name": "Kürschnerei",
-        "skill": 160,
+        "skill": 180,
         "max": 225
       },
       {
         "name": "Kräuterkunde",
-        "skill": 68,
-        "max": 75
+        "skill": 76,
+        "max": 150
       }
     ],
     "secondary": [
@@ -132,10 +132,10 @@
     },
     {
       "slot": "Rücken",
-      "name": "Säurefester Umhang",
-      "level": 18,
+      "name": "Weiches Weidencape",
+      "level": 27,
       "quality": "uncommon",
-      "id": 3582
+      "id": 16661
     },
     {
       "slot": "Waffenhand",
@@ -164,63 +164,63 @@
       "name": "Undercity",
       "standing": "Wohlwollend",
       "tier": 5,
-      "value": 2963,
+      "value": 3363,
       "max": 12000
     },
     {
       "name": "Orgrimmar",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 3043,
+      "value": 3725,
       "max": 6000
     },
     {
       "name": "Darkspear",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 861,
+      "value": 1711,
       "max": 6000
     },
     {
       "name": "Thunder Bluff",
       "standing": "Freundlich",
       "tier": 4,
-      "value": 295,
+      "value": 1163,
       "max": 6000
     },
     {
       "name": "Ratchet",
-      "standing": "Neutral",
-      "tier": 3,
-      "value": 2809,
-      "max": 3000
+      "standing": "Freundlich",
+      "tier": 4,
+      "value": 9,
+      "max": 6000
     },
     {
       "name": "Everlook",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1654,
+      "value": 1754,
       "max": 3000
     },
     {
       "name": "Booty Bay",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1654,
+      "value": 1754,
       "max": 3000
     },
     {
       "name": "Gadgetzan",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1654,
+      "value": 1754,
       "max": 3000
     },
     {
       "name": "Powderfuse",
       "standing": "Neutral",
       "tier": 3,
-      "value": 1654,
+      "value": 1754,
       "max": 3000
     },
     {
@@ -228,6 +228,13 @@
       "standing": "Neutral",
       "tier": 3,
       "value": 650,
+      "max": 3000
+    },
+    {
+      "name": "Der Irdene Ring",
+      "standing": "Neutral",
+      "tier": 3,
+      "value": 250,
       "max": 3000
     }
   ]
